@@ -1,5 +1,29 @@
 [
     {
+        "title": "Senior Data Scientist",
+        "company": "Duck Duck Go",
+        "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-11-29 12:54"
+    },
+    {
+        "title": "Senior Software Engineer (m/f/d)",
+        "company": "autoscout24",
+        "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-409968",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-11-29 12:54"
+    },
+    {
         "title": "Senior Solutions Architect",
         "company": "mongodb",
         "url": "https://www.arbeitnow.com/jobs/companies/mongodb/senior-solutions-architect-46499",
@@ -9,7 +33,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "Senior Backend & Platform Engineer (all genders)",
@@ -21,7 +45,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "DevOps/ML Engineer (m/f/d)",
@@ -33,67 +57,31 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 76,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
-        "title": "Staff Backend Engineer - Search Features & APIs (SABR)",
-        "company": "Constructor",
-        "url": "https://www.arbeitnow.com/jobs/companies/constructor/staff-backend-engineer-search-features-apis-sabr-munich-460585",
-        "loc": "Remote",
+        "title": "Software Engineer-II  Backend",
+        "company": "Socure",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/socure/software-engineer-ii-backend-london-174625",
+        "loc": "Hybrid - London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-11-29 01:00"
+        "tejas_score": 45,
+        "timestamp": "2026-11-29 12:54"
     },
     {
-        "title": "Senior Data Engineer (w/m/d)",
-        "company": "Arsipa GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/senior-data-engineer-berlin-334230",
-        "loc": "Berlin, Berlin, Deutschland",
+        "title": "Senior Software Engineer, Understanding",
+        "company": "Algolia",
+        "url": "https://www.arbeitnow.fr/jobs/companies/algolia/senior-software-engineer-understanding-paris-423133",
+        "loc": "Paris",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 76,
-        "timestamp": "2026-11-29 01:00"
-    },
-    {
-        "title": "Senior Data Scientist (m/f/d)",
-        "company": "Sport Alliance GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/sport-alliance-gmbh/remote-senior-data-scientist-118803",
-        "loc": "Remote (Germany)",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 76,
-        "timestamp": "2026-11-29 01:00"
-    },
-    {
-        "title": "Lead Data Engineer (Active SC clearance)",
-        "company": "Akersystems",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-133815",
-        "loc": "Remote/Home Based",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-11-29 01:00"
-    },
-    {
-        "title": "Senior Data Scientist",
-        "company": "Trainline",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/senior-data-scientist-london-473749",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-11-29 01:00"
+        "tejas_score": 45,
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "INTESCIA - DATA SCIENTIST (H/F) - Stage MASTER II (6 mois)",
@@ -105,7 +93,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "Data Engineer Intern",
@@ -117,7 +105,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "AI Architect",
@@ -129,7 +117,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "AI Architect",
@@ -141,7 +129,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "Cloud Platform Engineer",
@@ -153,7 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "AI Architect",
@@ -165,7 +153,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "AI Architect",
@@ -177,7 +165,19 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
+    },
+    {
+        "title": "Security Engineer",
+        "company": "Teampicnic",
+        "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/security-engineer-amsterdam-433686",
+        "loc": "Amsterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "Junior Data & AI Engineer (Finance)",
@@ -189,7 +189,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 91,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "[Interim] Senior Analytics Engineer (PowerBI & Databricks)",
@@ -201,7 +201,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 73,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "AI Engineer",
@@ -213,7 +213,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "Senior Security GRC Engineer",
@@ -225,7 +225,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "Staff DevOps Engineer, AI Security",
@@ -237,7 +237,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     },
     {
         "title": "Senior Data Engineer",
@@ -249,6 +249,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-11-29 01:00"
+        "timestamp": "2026-11-29 12:54"
     }
 ]
