@@ -1,5 +1,89 @@
 [
     {
+        "title": "Bioprocess Data Engineer",
+        "company": "MicroHarvest",
+        "url": "https://www.arbeitnow.com/jobs/companies/microharvest/bioprocess-data-engineer-hamburg-366232",
+        "loc": "Hamburg",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-11-30 05:53"
+    },
+    {
+        "title": "AI Engineer (Agentic)",
+        "company": "Coreweaveu",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/ai-engineer-agentic-london-372631",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-11-30 05:53"
+    },
+    {
+        "title": "Senior Backend Engineer",
+        "company": "Wheely",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/senior-backend-engineer-london-164653",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-11-30 05:53"
+    },
+    {
+        "title": "Backend Engineer (Mid/Senior), Marketplace",
+        "company": "Wheely",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/backend-engineer-mid-senior-marketplace-london-107444",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-11-30 05:53"
+    },
+    {
+        "title": "Backend Engineer (Mid/Senior), Maps",
+        "company": "Wheely",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/backend-engineer-mid-senior-maps-london-415168",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-11-30 05:53"
+    },
+    {
+        "title": "Backend Engineer",
+        "company": "Wheely",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/backend-engineer-london-234169",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-11-30 05:53"
+    },
+    {
+        "title": "Senior Engineer, Data Infrastructure",
+        "company": "Flagshippioneeringinc",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/flagshippioneeringinc/senior-engineer-data-infrastructure-cambridge-43372",
+        "loc": "Cambridge",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-11-30 05:53"
+    },
+    {
         "title": "Forward Deployed Engineer",
         "company": "Monday.com",
         "url": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/forward-deployed-engineer-london-285781",
@@ -9,7 +93,43 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-11-29 22:26"
+        "timestamp": "2026-11-30 05:53"
+    },
+    {
+        "title": "Senior/Staff Data Engineer (x/f/m)",
+        "company": "Doctolib",
+        "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-staff-data-engineer-levallois-perret-203374",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 84,
+        "timestamp": "2026-11-30 05:53"
+    },
+    {
+        "title": "Lead Enterprise AI Architect",
+        "company": "PROSTAFF Schweiz GmbH",
+        "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/lead-enterprise-ai-architect-bern-160948",
+        "loc": "Bern",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-11-30 05:53"
+    },
+    {
+        "title": "AI Platform Architect \u2013 GenAI, LLM &#38; Agentic AI",
+        "company": "PROSTAFF Schweiz GmbH",
+        "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/ai-platform-architect-genai-llm-38-agentic-ai-bern-228862",
+        "loc": "Bern",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 50,
+        "timestamp": "2026-11-30 05:53"
     },
     {
         "title": "Deployed Solutions Engineer - Netherlands",
@@ -21,7 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-11-29 22:26"
+        "timestamp": "2026-11-30 05:53"
     },
     {
         "title": "Manager, People Analytics",
@@ -33,7 +153,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-11-29 22:26"
+        "timestamp": "2026-11-30 05:53"
     },
     {
         "title": "Senior Data Engineer",
@@ -45,6 +165,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-11-29 22:26"
+        "timestamp": "2026-11-30 05:53"
     }
 ]
