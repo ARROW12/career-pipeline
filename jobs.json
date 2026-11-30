@@ -1,99 +1,123 @@
 [
     {
-        "title": "Bioprocess Data Engineer",
-        "company": "MicroHarvest",
-        "url": "https://www.arbeitnow.com/jobs/companies/microharvest/bioprocess-data-engineer-hamburg-366232",
-        "loc": "Hamburg",
+        "title": "Principal Data & AI Engineer (m/w/d)",
+        "company": "Alexander Thamm GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/alexander-thamm-gmbh/principal-data-ai-engineer-munich-421675",
+        "loc": "Munich",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-11-30 05:53"
+        "tejas_score": 76,
+        "timestamp": "2026-11-30 20:45"
     },
     {
-        "title": "AI Engineer (Agentic)",
-        "company": "Coreweaveu",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/ai-engineer-agentic-london-372631",
-        "loc": "London",
+        "title": "Senior / Principal AI Engineer, Agentic AI",
+        "company": "Northbound",
+        "url": "https://www.arbeitnow.com/jobs/companies/northbound/senior-principal-ai-engineer-agentic-ai-berlin-376182",
+        "loc": "Berlin",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-11-30 05:53"
+        "tejas_score": 83,
+        "timestamp": "2026-11-30 20:45"
     },
     {
-        "title": "Senior Backend Engineer",
-        "company": "Wheely",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/senior-backend-engineer-london-164653",
-        "loc": "London",
+        "title": "Forward Deployed Engineer",
+        "company": "Honeycomb",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/honeycomb/forward-deployed-engineer-335300",
+        "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-11-30 05:53"
+        "tejas_score": 61,
+        "timestamp": "2026-11-30 20:45"
     },
     {
-        "title": "Backend Engineer (Mid/Senior), Marketplace",
-        "company": "Wheely",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/backend-engineer-mid-senior-marketplace-london-107444",
-        "loc": "London",
+        "title": "Founding Engineer",
+        "company": "True Talent Solutions Partners",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-140583",
+        "loc": "England",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-11-30 05:53"
+        "tejas_score": 60,
+        "timestamp": "2026-11-30 20:45"
     },
     {
-        "title": "Backend Engineer (Mid/Senior), Maps",
-        "company": "Wheely",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/backend-engineer-mid-senior-maps-london-415168",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-11-30 05:53"
-    },
-    {
-        "title": "Backend Engineer",
-        "company": "Wheely",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/backend-engineer-london-234169",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-11-30 05:53"
-    },
-    {
-        "title": "Senior Engineer, Data Infrastructure",
-        "company": "Flagshippioneeringinc",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/flagshippioneeringinc/senior-engineer-data-infrastructure-cambridge-43372",
-        "loc": "Cambridge",
+        "title": "Principal Data Platform Engineer - SC cleared",
+        "company": "Akersystems",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-principal-data-platform-engineer-sc-cleared-15742",
+        "loc": "Remote/Home Based",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-11-30 05:53"
+        "timestamp": "2026-11-30 20:45"
     },
     {
-        "title": "Forward Deployed Engineer",
-        "company": "Monday.com",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/forward-deployed-engineer-london-285781",
+        "title": "Lead Data Platform Engineer - SC cleared",
+        "company": "Akersystems",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-platform-engineer-sc-cleared-222720",
+        "loc": "Remote/Home Based",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 84,
+        "timestamp": "2026-11-30 20:45"
+    },
+    {
+        "title": "Lead Data Engineer (Active SC clearance)",
+        "company": "Akersystems",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-123902",
+        "loc": "Remote/Home Based",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-11-30 20:45"
+    },
+    {
+        "title": "Lead Data Engineer (Active SC clearance)",
+        "company": "Akersystems",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-349191",
+        "loc": "Remote/Home Based",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 84,
+        "timestamp": "2026-11-30 20:45"
+    },
+    {
+        "title": "Lead Data Engineer (Active SC clearance)",
+        "company": "Akersystems",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-89815",
+        "loc": "Remote/Home Based",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-11-30 20:45"
+    },
+    {
+        "title": "Principal Data Engineer",
+        "company": "Fundingcircle",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/principal-data-engineer-london-201575",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-11-30 05:53"
+        "tejas_score": 54,
+        "timestamp": "2026-11-30 20:45"
     },
     {
         "title": "Senior/Staff Data Engineer (x/f/m)",
@@ -105,7 +129,43 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 84,
-        "timestamp": "2026-11-30 05:53"
+        "timestamp": "2026-11-30 20:45"
+    },
+    {
+        "title": "Technical Support & DevOps Engineer",
+        "company": "Atfinity",
+        "url": "https://www.arbeitnow.ch/jobs/companies/atfinity/technical-support-devops-engineer-zurich-381466",
+        "loc": "Z\u00fcrich",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-11-30 20:45"
+    },
+    {
+        "title": "Application Support Engineer \u2013 Finance IT (SQL, Python)",
+        "company": "PROSTAFF Schweiz GmbH",
+        "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/application-support-engineer-finance-it-sql-python-zurich-6376",
+        "loc": "Z\u00fcrich",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 70,
+        "timestamp": "2026-11-30 20:45"
+    },
+    {
+        "title": "Systems & IT Engineer (w/m/d) 100%",
+        "company": "Papers AG",
+        "url": "https://www.arbeitnow.ch/jobs/companies/papers-ag/systems-it-engineer-100-zug-496853",
+        "loc": "Zug",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-11-30 20:45"
     },
     {
         "title": "Lead Enterprise AI Architect",
@@ -117,7 +177,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-11-30 05:53"
+        "timestamp": "2026-11-30 20:45"
     },
     {
         "title": "AI Platform Architect \u2013 GenAI, LLM &#38; Agentic AI",
@@ -129,31 +189,19 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 50,
-        "timestamp": "2026-11-30 05:53"
+        "timestamp": "2026-11-30 20:45"
     },
     {
-        "title": "Deployed Solutions Engineer - Netherlands",
-        "company": "Janes",
-        "url": "https://www.arbeitnow.nl/jobs/companies/janes/deployed-solutions-engineer-netherlands-52458",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-11-30 05:53"
-    },
-    {
-        "title": "Manager, People Analytics",
-        "company": "Canonical_Managed_Posts",
-        "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/manager-people-analytics-amsterdam-138543",
+        "title": "Deployed Architect, Professional Services (Amsterdam)",
+        "company": "LangChain",
+        "url": "https://www.arbeitnow.nl/jobs/companies/langchain/deployed-architect-professional-services-amsterdam-221750",
         "loc": "Amsterdam",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-11-30 05:53"
+        "tejas_score": 46,
+        "timestamp": "2026-11-30 20:45"
     },
     {
         "title": "Senior Data Engineer",
@@ -165,6 +213,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-11-30 05:53"
+        "timestamp": "2026-11-30 20:45"
     }
 ]
