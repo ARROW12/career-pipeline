@@ -1,135 +1,75 @@
 [
     {
-        "title": "Senior Engineer Datenmigration (m/w/d) \u2013 Informatica & Oracle/PL-SQL",
-        "company": "Callista Group AG",
-        "url": "https://www.arbeitnow.com/jobs/companies/callista-group-ag/remote-senior-engineer-datenmigration-informatica-oracle-pl-sql-frankfurt-42657",
+        "title": "Senior Data Engineer",
+        "company": "Flagstone",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/flagstone/senior-data-engineer-london-138584",
+        "loc": "London Office",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-03 17:45"
+    },
+    {
+        "title": "Engineering Manager \u2013 Data Transformation (x/f/m)",
+        "company": "Doctolib",
+        "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/engineering-manager-data-transformation-levallois-perret-486647",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 69,
+        "timestamp": "2026-12-03 17:45"
+    },
+    {
+        "title": "Staff Site Reliability Engineer",
+        "company": "Adikteev",
+        "url": "https://www.arbeitnow.fr/jobs/companies/adikteev/remote-staff-site-reliability-engineer-paris-421510",
         "loc": "Remote job",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 50,
-        "timestamp": "2026-12-02 13:29"
+        "tejas_score": 76,
+        "timestamp": "2026-12-03 17:45"
     },
     {
-        "title": "Senior SAP Analytics & AI Consultant (m/w/d)",
-        "company": "promantis GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/promantis-gmbh/senior-sap-analytics-ai-consultant-berlin-257730",
-        "loc": "Berlin",
+        "title": "Solutions Architect, CustomerLake",
+        "company": "databricks",
+        "url": "https://www.arbeitnow.fr/jobs/companies/databricks/solutions-architect-customerlake-paris-247883",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 76,
+        "timestamp": "2026-12-03 17:45"
+    },
+    {
+        "title": "Analytics Engineer",
+        "company": "dataiku",
+        "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/analytics-engineer-paris-434439",
+        "loc": "Paris",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-02 13:29"
+        "timestamp": "2026-12-03 17:45"
     },
     {
-        "title": "Senior Full-Stack Engineer (Python/Django + Vue.js)",
-        "company": "Hivebuy",
-        "url": "https://www.arbeitnow.com/jobs/companies/hivebuy/senior-full-stack-engineer-python-django-vuejs-berlin-340544",
-        "loc": "Berlin",
+        "title": "(Senior) Principal Data Engineer",
+        "company": "Valcon",
+        "url": "https://www.arbeitnow.nl/jobs/companies/valcon/senior-principal-data-engineer-utrecht-276659",
+        "loc": "Utrecht",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 81,
-        "timestamp": "2026-12-02 13:29"
-    },
-    {
-        "title": "Junior Engineer (Typescript / Python / DevOps / AI / Data)",
-        "company": "Almedia",
-        "url": "https://www.arbeitnow.com/jobs/companies/almedia/junior-engineer-typescript-python-devops-ai-data-berlin-65405",
-        "loc": "Berlin",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 58,
-        "timestamp": "2026-12-02 13:29"
-    },
-    {
-        "title": "Principal Database Engineer",
-        "company": "Payward",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/principal-database-engineer-london-105697",
-        "loc": "United Kingdom",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-02 13:29"
-    },
-    {
-        "title": "Golang Backend Engineer, Financial Product Fraud",
-        "company": "Deliveroo ",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/golang-backend-engineer-financial-product-fraud-london-414895",
-        "loc": "London, England, United Kingdom",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-02 13:29"
-    },
-    {
-        "title": "Analytics Engineer, Finance Systems & Data",
-        "company": "Vinteden",
-        "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/analytics-engineer-finance-systems-data-amsterdam-239485",
-        "loc": "Amsterdam",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-02 13:29"
-    },
-    {
-        "title": "Principal Infrastructure Engineer",
-        "company": "Sezzle",
-        "url": "https://www.arbeitnow.nl/jobs/companies/sezzle/remote-principal-infrastructure-engineer-317438",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-02 13:29"
-    },
-    {
-        "title": "Agentic Platform Engineer",
-        "company": "12Build",
-        "url": "https://www.arbeitnow.nl/jobs/companies/12build/agentic-platform-engineer-nijverdal-120653",
-        "loc": "Nijverdal, Overijssel, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-02 13:29"
-    },
-    {
-        "title": "Software Engineer - Python Backend",
-        "company": "Schubergphilis",
-        "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/software-engineer-python-backend-schiphol-rijk-315200",
-        "loc": "Schiphol-Rijk",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 65,
-        "timestamp": "2026-12-02 13:29"
-    },
-    {
-        "title": "Platform Engineer - Backup & Recovery",
-        "company": "Schubergphilis",
-        "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/platform-engineer-backup-recovery-rotterdam-schiphol-rijk-69790",
-        "loc": "Rotterdam; Schiphol-Rijk",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-02 13:29"
+        "tejas_score": 60,
+        "timestamp": "2026-12-03 17:45"
     },
     {
         "title": "Senior Data Engineer",
@@ -141,6 +81,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-02 13:29"
+        "timestamp": "2026-12-03 17:45"
     }
 ]
