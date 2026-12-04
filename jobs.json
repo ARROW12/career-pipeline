@@ -1,159 +1,135 @@
 [
     {
-        "title": "Senior Python Backend Engineer (m/f/x)",
-        "company": "Makersite GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-192477",
-        "loc": "Remote job",
+        "title": "Staff Data Scientist",
+        "company": "Duck Duck Go",
+        "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690",
+        "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 50,
-        "timestamp": "2026-12-04 10:04"
+        "tejas_score": 53,
+        "timestamp": "2026-12-04 20:14"
     },
     {
-        "title": "Data Engineer (Senior /Staff level)",
-        "company": "Joko",
-        "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028",
+        "title": "Senior DevOps Engineer",
+        "company": "Catapult Sports",
+        "url": "https://www.arbeitnow.com/jobs/companies/catapult-sports/senior-devops-engineer-cologne-413675",
+        "loc": "Cologne, North Rhine-Westphalia, Germany",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-04 20:14"
+    },
+    {
+        "title": "Golang Backend Engineer, Financial Product Fraud",
+        "company": "Deliveroo",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/golang-backend-engineer-financial-product-fraud-london-131609",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-04 20:14"
+    },
+    {
+        "title": "Freelance Backend Engineer",
+        "company": "Projectsbyif",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/projectsbyif/freelance-backend-engineer-london-120470",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-12-04 20:14"
+    },
+    {
+        "title": "Senior Consulting Engineer",
+        "company": "mongodb",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/mongodb/senior-consulting-engineer-54523",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-04 20:14"
+    },
+    {
+        "title": "Senior AI Engineer \ud83c\uddea\ud83c\uddfa",
+        "company": "Pennylane SAS",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-ai-engineer-paris-405374",
+        "loc": "All France (remote)",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-04 20:14"
+    },
+    {
+        "title": "Data Engineer H/F",
+        "company": "capco",
+        "url": "https://www.arbeitnow.fr/jobs/companies/capco/data-engineer-h-f-169945",
         "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 83,
-        "timestamp": "2026-12-04 10:04"
+        "timestamp": "2026-12-04 20:14"
     },
     {
-        "title": "Senior Data Analyst - Operations (m/f/x)",
-        "company": "FINN",
-        "url": "https://www.arbeitnow.com/jobs/companies/finn/senior-data-analyst-operations-germany-346315",
-        "loc": "Germany",
+        "title": "Forward Deployed Engineer",
+        "company": "Ethon",
+        "url": "https://www.arbeitnow.ch/jobs/companies/ethon/forward-deployed-engineer-zurich-287341",
+        "loc": "Z\u00fcrich",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-04 10:04"
+        "timestamp": "2026-12-04 20:14"
     },
     {
-        "title": "AI Solution Architect (m/w/d)",
-        "company": "virtual7 GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
-        "loc": "Homeoffice",
+        "title": "Data Engineer/Analyst",
+        "company": "capco",
+        "url": "https://www.arbeitnow.ch/jobs/companies/capco/data-engineer-analyst-218518",
+        "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-04 10:04"
+        "tejas_score": 60,
+        "timestamp": "2026-12-04 20:14"
     },
     {
-        "title": "AI Engineer",
-        "company": "Knowunity GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/ai-engineer-berlin-214580",
-        "loc": "Berlin",
+        "title": "Senior Applied ML Engineer | Kimchi (Model Router)",
+        "company": "Kimchi",
+        "url": "https://www.arbeitnow.nl/jobs/companies/kimchi/senior-applied-ml-engineer-kimchi-model-router-120020",
+        "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-04 10:04"
+        "tejas_score": 46,
+        "timestamp": "2026-12-04 20:14"
     },
     {
-        "title": "Senior Backend & Platform Engineer (all genders)",
-        "company": "Lio",
-        "url": "https://www.arbeitnow.com/jobs/companies/lio/senior-backend-platform-engineer-all-genders-munich-488643",
-        "loc": "Munich Office",
+        "title": "Security Engineer",
+        "company": "Polarsteps",
+        "url": "https://www.arbeitnow.nl/jobs/companies/polarsteps/security-engineer-amsterdam-220378",
+        "loc": "Amsterdam",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-04 10:04"
-    },
-    {
-        "title": "Data Engineering Lead",
-        "company": "Wisdomtree UK",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/wisdomtree-uk/data-engineering-lead-london-359362",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 83,
-        "timestamp": "2026-12-04 10:04"
-    },
-    {
-        "title": "Senior Machine Learning Engineer, MLOps",
-        "company": "Woven By Toyota",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/woven-by-toyota/senior-machine-learning-engineer-mlops-london-250074",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-04 10:04"
-    },
-    {
-        "title": "Senior Data Scientist - Automated Driving",
-        "company": "Woven By Toyota",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/woven-by-toyota/senior-data-scientist-automated-driving-london-74124",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-04 10:04"
-    },
-    {
-        "title": "Machine Learning Engineer, MLOps",
-        "company": "Woven By Toyota",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/woven-by-toyota/machine-learning-engineer-mlops-london-496407",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-04 10:04"
-    },
-    {
-        "title": "Back-end and Integration Engineer",
-        "company": "Outsight",
-        "url": "https://www.arbeitnow.fr/jobs/companies/outsight/back-end-and-integration-engineer-paris-344809",
-        "loc": "Paris",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-04 10:04"
-    },
-    {
-        "title": "Senior Software Engineer, Platform - Paris",
-        "company": "Swile",
-        "url": "https://www.arbeitnow.fr/jobs/companies/swile/senior-software-engineer-platform-paris-paris-france-396535",
-        "loc": "Paris, France",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 91,
-        "timestamp": "2026-12-04 10:04"
-    },
-    {
-        "title": "Senior Software Engineer, Platform - Montpellier",
-        "company": "Swile",
-        "url": "https://www.arbeitnow.fr/jobs/companies/swile/senior-software-engineer-platform-montpellier-montpellier-france-312185",
-        "loc": "Montpellier, France",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 91,
-        "timestamp": "2026-12-04 10:04"
+        "tejas_score": 60,
+        "timestamp": "2026-12-04 20:14"
     },
     {
         "title": "AI Data Engineer - 6 to 12 Months Contract",
@@ -165,7 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-04 10:04"
+        "timestamp": "2026-12-04 20:14"
     },
     {
         "title": "Junior Data Engineer",
@@ -177,7 +153,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-04 10:04"
+        "timestamp": "2026-12-04 20:14"
     },
     {
         "title": "Senior Data Engineer",
@@ -189,7 +165,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 76,
-        "timestamp": "2026-12-04 10:04"
+        "timestamp": "2026-12-04 20:14"
     },
     {
         "title": "Medior Data Engineer",
@@ -201,7 +177,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-04 10:04"
+        "timestamp": "2026-12-04 20:14"
     },
     {
         "title": "Senior Data Engineer",
@@ -213,6 +189,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-04 10:04"
+        "timestamp": "2026-12-04 20:14"
     }
 ]
