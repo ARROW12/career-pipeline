@@ -1,87 +1,135 @@
 [
     {
-        "title": "Staff Data Scientist",
-        "company": "Duck Duck Go",
-        "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-04 20:14"
-    },
-    {
-        "title": "Senior DevOps Engineer",
-        "company": "Catapult Sports",
-        "url": "https://www.arbeitnow.com/jobs/companies/catapult-sports/senior-devops-engineer-cologne-413675",
-        "loc": "Cologne, North Rhine-Westphalia, Germany",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-04 20:14"
-    },
-    {
-        "title": "Golang Backend Engineer, Financial Product Fraud",
-        "company": "Deliveroo",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/golang-backend-engineer-financial-product-fraud-london-131609",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-04 20:14"
-    },
-    {
-        "title": "Freelance Backend Engineer",
-        "company": "Projectsbyif",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/projectsbyif/freelance-backend-engineer-london-120470",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-04 20:14"
-    },
-    {
-        "title": "Senior Consulting Engineer",
-        "company": "mongodb",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/mongodb/senior-consulting-engineer-54523",
+        "title": "Senior Security GRC Engineer",
+        "company": "mozilla",
+        "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-security-grc-engineer-76249",
         "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-04 20:14"
+        "timestamp": "2026-12-05 05:47"
     },
     {
-        "title": "Senior AI Engineer \ud83c\uddea\ud83c\uddfa",
-        "company": "Pennylane SAS",
-        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-ai-engineer-paris-405374",
-        "loc": "All France (remote)",
+        "title": "Cloud Native Senior Architect, Portworx (EMEA)",
+        "company": "purestorage",
+        "url": "https://www.arbeitnow.com/jobs/companies/purestorage/cloud-native-senior-architect-portworx-emea-munich-127978",
+        "loc": "Munich",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-04 20:14"
+        "tejas_score": 61,
+        "timestamp": "2026-12-05 05:47"
     },
     {
-        "title": "Data Engineer H/F",
-        "company": "capco",
-        "url": "https://www.arbeitnow.fr/jobs/companies/capco/data-engineer-h-f-169945",
+        "title": "Senior Software Engineer, Containers",
+        "company": "chainguard",
+        "url": "https://www.arbeitnow.com/jobs/companies/chainguard/senior-software-engineer-containers-120070",
         "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 83,
-        "timestamp": "2026-12-04 20:14"
+        "tejas_score": 61,
+        "timestamp": "2026-12-05 05:47"
+    },
+    {
+        "title": "Senior Identity Platform Engineer",
+        "company": "planetlabs",
+        "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/senior-identity-platform-engineer-berlin-372939",
+        "loc": "Berlin",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-05 05:47"
+    },
+    {
+        "title": "Staff Go Backend Developer (f/m/d)",
+        "company": "adjoe",
+        "url": "https://www.arbeitnow.com/jobs/companies/adjoe/staff-go-backend-developer-hamburg-77838",
+        "loc": "Hamburg",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-05 05:47"
+    },
+    {
+        "title": "Data & ML Engineer",
+        "company": "Beo Energy",
+        "url": "https://www.arbeitnow.com/jobs/companies/beo-energy/data-ml-engineer-munich-114679",
+        "loc": "Munich",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 92,
+        "timestamp": "2026-12-05 05:47"
+    },
+    {
+        "title": "Senior Security GRC Engineer",
+        "company": "mozilla",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/senior-security-grc-engineer-316663",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-05 05:47"
+    },
+    {
+        "title": "Cloud Native Senior Architect, Portworx (EMEA)",
+        "company": "purestorage",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/cloud-native-senior-architect-portworx-emea-staines-252847",
+        "loc": "Staines",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-05 05:47"
+    },
+    {
+        "title": "Senior Software Engineer, Containers",
+        "company": "chainguard",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/senior-software-engineer-containers-166552",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-05 05:47"
+    },
+    {
+        "title": "Cloud Native Senior Architect, Portworx (EMEA)",
+        "company": "purestorage",
+        "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/cloud-native-senior-architect-portworx-emea-paris-371024",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-05 05:47"
+    },
+    {
+        "title": "Senior Data Engineer - Databricks & Spark",
+        "company": "shifttechnology",
+        "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-engineer-databricks-spark-283629",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 100,
+        "timestamp": "2026-12-05 05:47"
     },
     {
         "title": "Forward Deployed Engineer",
@@ -93,7 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-04 20:14"
+        "timestamp": "2026-12-05 05:47"
     },
     {
         "title": "Data Engineer/Analyst",
@@ -105,7 +153,31 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 60,
-        "timestamp": "2026-12-04 20:14"
+        "timestamp": "2026-12-05 05:47"
+    },
+    {
+        "title": "Cloud Native Senior Architect, Portworx (EMEA)",
+        "company": "purestorage",
+        "url": "https://www.arbeitnow.nl/jobs/companies/purestorage/cloud-native-senior-architect-portworx-emea-amsterdam-16874",
+        "loc": "Amsterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-05 05:47"
+    },
+    {
+        "title": "Senior Backend Engineer - GenAI Platform",
+        "company": "DPG Media",
+        "url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/senior-backend-engineer-genai-platform-amsterdam-97115",
+        "loc": "Amsterdam, Noord-Holland, Nederland",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-05 05:47"
     },
     {
         "title": "Senior Applied ML Engineer | Kimchi (Model Router)",
@@ -117,7 +189,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-04 20:14"
+        "timestamp": "2026-12-05 05:47"
     },
     {
         "title": "Security Engineer",
@@ -129,55 +201,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 60,
-        "timestamp": "2026-12-04 20:14"
-    },
-    {
-        "title": "AI Data Engineer - 6 to 12 Months Contract",
-        "company": "Belmont Lavan Ltd",
-        "url": "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/ai-data-engineer-6-to-12-months-contract-veldhoven-482975",
-        "loc": "Veldhoven, Netherlands",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-04 20:14"
-    },
-    {
-        "title": "Junior Data Engineer",
-        "company": "IG&H",
-        "url": "https://www.arbeitnow.nl/jobs/companies/igh/junior-data-engineer-utrecht-217872",
-        "loc": "Utrecht, Utrecht, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-04 20:14"
-    },
-    {
-        "title": "Senior Data Engineer",
-        "company": "IG&H",
-        "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-data-engineer-utrecht-397531",
-        "loc": "Utrecht, Utrecht, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 76,
-        "timestamp": "2026-12-04 20:14"
-    },
-    {
-        "title": "Medior Data Engineer",
-        "company": "IG&H",
-        "url": "https://www.arbeitnow.nl/jobs/companies/igh/medior-data-engineer-utrecht-137954",
-        "loc": "Utrecht, Utrecht, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-04 20:14"
+        "timestamp": "2026-12-05 05:47"
     },
     {
         "title": "Senior Data Engineer",
@@ -189,6 +213,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-04 20:14"
+        "timestamp": "2026-12-05 05:47"
     }
 ]
