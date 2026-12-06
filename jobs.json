@@ -1,135 +1,123 @@
 [
     {
-        "title": "Data Analyst - Logistics",
-        "company": "All Your BI",
-        "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-analyst-logistics-berlin-150656",
+        "title": "Senior Fullstack Software Engineer, Analyze & Report (f/m/d)",
+        "company": "Solactive AG",
+        "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-fullstack-software-engineer-analyze-report-berlin-2083",
         "loc": "Berlin",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-06 01:26"
-    },
-    {
-        "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-481937",
-        "loc": "Karlsruhe, Baden-W\u00fcrttemberg, Deutschland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
-        "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-        "company": "databricks",
-        "url": "https://www.arbeitnow.com/jobs/companies/databricks/lead-solutions-architect-generative-ai-emea-emerging-dnb-414618",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 76,
-        "timestamp": "2026-12-06 01:26"
-    },
-    {
-        "title": "Deployed Architect, Professional Services (London)",
-        "company": "LangChain",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/deployed-architect-professional-services-london-335133",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-06 01:26"
-    },
-    {
-        "title": "Senior Cloud & Automation Engineer (AWS/Azure)",
-        "company": "Firmus",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-cloud-automation-engineer-aws-azure-sydney-australia-444543",
-        "loc": "Sydney, Australia",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 66,
-        "timestamp": "2026-12-06 01:26"
-    },
-    {
-        "title": "Senior Business Systems & Integration Engineer",
-        "company": "Firmus",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-business-systems-integration-engineer-sydney-australia-49452",
-        "loc": "Sydney, Australia",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-06 01:26"
-    },
-    {
-        "title": "Senior Software Engineer, Backend (International Payments)",
-        "company": "Affirm",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/affirm/senior-software-engineer-backend-international-payments-477397",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-06 01:26"
-    },
-    {
-        "title": "Data Analyst",
-        "company": "Trainline",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/data-analyst-london-57281",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-06 01:26"
-    },
-    {
-        "title": "AI Engineer I",
-        "company": "Globalizationpartners",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/globalizationpartners/ai-engineer-i-417559",
-        "loc": "Remote",
+        "title": "Senior Full-Stack Engineer (m/f/d)",
+        "company": "Buying Labs",
+        "url": "https://www.arbeitnow.com/jobs/companies/buying-labs/senior-full-stack-engineer-hamburg-267426",
+        "loc": "Hamburg",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
-        "title": "Data Center Energy Analyst",
-        "company": "Coreweaveu",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/data-center-energy-analyst-london-102477",
+        "title": "Product Engineer (m/f/d)",
+        "company": "Buying Labs",
+        "url": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-472453",
+        "loc": "Hamburg",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-12-06 12:50"
+    },
+    {
+        "title": "Product Engineer (m/w/d)",
+        "company": "Buying Labs",
+        "url": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-65201",
+        "loc": "Hamburg",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-12-06 12:50"
+    },
+    {
+        "title": "Data Analyst",
+        "company": "Clearscoretechnologylimited",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/data-analyst-london-84027",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 60,
+        "timestamp": "2026-12-06 12:50"
+    },
+    {
+        "title": "Senior Software Engineer",
+        "company": "sonymusicentertainment",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonymusicentertainment/senior-software-engineer-london-333847",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
-        "title": "Forward Deployed Engineer",
-        "company": "Kong",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/kong/forward-deployed-engineer-england-279227",
-        "loc": "England, United Kingdom",
+        "title": "Lead Software Engineer",
+        "company": "sonymusicentertainment",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonymusicentertainment/lead-software-engineer-london-295383",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-06 12:50"
+    },
+    {
+        "title": "Lead Software Engineer",
+        "company": "sonymusicentertainment",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonymusicentertainment/lead-software-engineer-london-364837",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-06 12:50"
+    },
+    {
+        "title": "Senior Data Engineer",
+        "company": "Swap",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/swap/senior-data-engineer-london-301535",
+        "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
+    },
+    {
+        "title": "Senior Data Scientist",
+        "company": "Mubi",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/mubi/senior-data-scientist-london-89670",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-06 12:50"
     },
     {
         "title": "Forward Deployed Engineer",
@@ -141,7 +129,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
         "title": "Sr. Solutions Architect France",
@@ -153,7 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
         "title": "Solutions Architect Greenfield Enterprise France",
@@ -165,7 +153,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 75,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
         "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
@@ -177,19 +165,19 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 76,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
-        "title": "Cloud Native Senior Architect, Portworx (EMEA)",
-        "company": "purestorage",
-        "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/cloud-native-senior-architect-portworx-emea-paris-371024",
-        "loc": "Paris",
+        "title": "AI Applied Engineer",
+        "company": "Artefactjobs",
+        "url": "https://www.arbeitnow.ch/jobs/companies/artefactjobs/ai-applied-engineer-lausanne-vaud-459681",
+        "loc": "Lausanne, Vaud",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-06 01:26"
+        "tejas_score": 68,
+        "timestamp": "2026-12-06 12:50"
     },
     {
         "title": "Solutions Architect",
@@ -201,7 +189,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 75,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
         "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
@@ -213,7 +201,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 76,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
         "title": "Cloud Native Senior Architect, Portworx (EMEA)",
@@ -225,7 +213,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
         "title": "Senior Backend Engineer - GenAI Platform",
@@ -237,7 +225,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     },
     {
         "title": "Senior Data Engineer",
@@ -249,6 +237,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-06 01:26"
+        "timestamp": "2026-12-06 12:50"
     }
 ]
