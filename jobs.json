@@ -1,15 +1,63 @@
 [
     {
-        "title": "Consulting Architect - Security (EMEA / Public Sector eligible )",
-        "company": "Referralsuseonly",
-        "url": "https://www.arbeitnow.com/jobs/companies/referralsuseonly/consulting-architect-security-emea-public-sector-eligible-72741",
-        "loc": "Remote",
+        "title": "Forward Deployed Engineer (w/m/d/x)",
+        "company": "Emil Group Gmbh",
+        "url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/forward-deployed-engineer-x-berlin-458445",
+        "loc": "Berlin",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-06 22:36"
+        "tejas_score": 45,
+        "timestamp": "2026-12-07 05:54"
+    },
+    {
+        "title": "AI Full Stack Engineer (m/w/d)",
+        "company": "Merantix Momentum",
+        "url": "https://www.arbeitnow.com/jobs/companies/merantix-momentum/ai-full-stack-engineer-berlin-480896",
+        "loc": "Berlin",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-07 05:54"
+    },
+    {
+        "title": "(FDE)/ AI Solutions Engineer",
+        "company": "Jobgether",
+        "url": "https://www.arbeitnow.com/jobs/companies/jobgether/fde-ai-solutions-engineer-germany-206337",
+        "loc": "Germany",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-07 05:54"
+    },
+    {
+        "title": "(FDE)/ AI Solutions Engineer",
+        "company": "Jobgether",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/jobgether/fde-ai-solutions-engineer-uk-233791",
+        "loc": "UK",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-07 05:54"
+    },
+    {
+        "title": "Senior Fullstack Software Engineer",
+        "company": "Pigment",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/pigment/senior-fullstack-software-engineer-london-464117",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-07 05:54"
     },
     {
         "title": "Data Technical Trainer",
@@ -21,67 +69,31 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-06 22:36"
+        "timestamp": "2026-12-07 05:54"
     },
     {
-        "title": "Senior Applied ML Engineer | Kimchi (Model Router)",
-        "company": "Kimchi",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/kimchi/senior-applied-ml-engineer-kimchi-model-router-67884",
-        "loc": "Remote",
+        "title": "(FDE)/ AI Solutions Engineer",
+        "company": "Jobgether",
+        "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/fde-ai-solutions-engineer-france-482167",
+        "loc": "France",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-06 22:36"
+        "tejas_score": 53,
+        "timestamp": "2026-12-07 05:54"
     },
     {
-        "title": "Data Analyst",
-        "company": "Clearscoretechnologylimited",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/data-analyst-london-84027",
-        "loc": "London",
+        "title": "(FDE)/ AI Solutions Engineer",
+        "company": "Jobgether",
+        "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/fde-ai-solutions-engineer-switzerland-460704",
+        "loc": "Switzerland",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 60,
-        "timestamp": "2026-12-06 22:36"
-    },
-    {
-        "title": "Senior Software Engineer",
-        "company": "sonymusicentertainment",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonymusicentertainment/senior-software-engineer-london-333847",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-06 22:36"
-    },
-    {
-        "title": "Lead Software Engineer",
-        "company": "sonymusicentertainment",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonymusicentertainment/lead-software-engineer-london-295383",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-06 22:36"
-    },
-    {
-        "title": "Lead Software Engineer",
-        "company": "sonymusicentertainment",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonymusicentertainment/lead-software-engineer-london-364837",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-06 22:36"
+        "tejas_score": 53,
+        "timestamp": "2026-12-07 05:54"
     },
     {
         "title": "AI Applied Engineer",
@@ -93,7 +105,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-06 22:36"
+        "timestamp": "2026-12-07 05:54"
     },
     {
         "title": "Solutions Architect",
@@ -105,7 +117,43 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 75,
-        "timestamp": "2026-12-06 22:36"
+        "timestamp": "2026-12-07 05:54"
+    },
+    {
+        "title": "Senior AI Full Stack Engineer",
+        "company": "Tomtom",
+        "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-full-stack-engineer-amsterdam-the-netherlands-207347",
+        "loc": "Amsterdam, The Netherlands",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-07 05:54"
+    },
+    {
+        "title": "Enterprise AI Principal - Intelligence Center X - EMEA",
+        "company": "Mendix",
+        "url": "https://www.arbeitnow.nl/jobs/companies/mendix/enterprise-ai-principal-intelligence-center-x-emea-rotterdam-50938",
+        "loc": "Rotterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-07 05:54"
+    },
+    {
+        "title": "(FDE)/ AI Solutions Engineer",
+        "company": "Jobgether",
+        "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/fde-ai-solutions-engineer-netherlands-313580",
+        "loc": "Netherlands",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-07 05:54"
     },
     {
         "title": "Data Platform Lead",
@@ -117,31 +165,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 54,
-        "timestamp": "2026-12-06 22:36"
-    },
-    {
-        "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-        "company": "databricks",
-        "url": "https://www.arbeitnow.nl/jobs/companies/databricks/lead-solutions-architect-generative-ai-emea-emerging-dnb-amsterdam-228633",
-        "loc": "Amsterdam",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 76,
-        "timestamp": "2026-12-06 22:36"
-    },
-    {
-        "title": "Cloud Native Senior Architect, Portworx (EMEA)",
-        "company": "purestorage",
-        "url": "https://www.arbeitnow.nl/jobs/companies/purestorage/cloud-native-senior-architect-portworx-emea-amsterdam-16874",
-        "loc": "Amsterdam",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-06 22:36"
+        "timestamp": "2026-12-07 05:54"
     },
     {
         "title": "Senior Data Engineer",
@@ -153,6 +177,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-06 22:36"
+        "timestamp": "2026-12-07 05:54"
     }
 ]
