@@ -1,75 +1,135 @@
 [
     {
-        "title": "Forward Deployed Engineer (w/m/d/x)",
-        "company": "Emil Group Gmbh",
-        "url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/forward-deployed-engineer-x-berlin-458445",
-        "loc": "Berlin",
+        "title": "AI Engineer - Analytics & End-User Insights",
+        "company": "Intersnack IT KG",
+        "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/ai-engineer-analytics-end-user-insights-dusseldorf-484424",
+        "loc": "D\u00fcsseldorf, Nordrhein-Westfalen, Germany",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-07 05:54"
+        "tejas_score": 83,
+        "timestamp": "2026-12-07 21:19"
     },
     {
-        "title": "AI Full Stack Engineer (m/w/d)",
-        "company": "Merantix Momentum",
-        "url": "https://www.arbeitnow.com/jobs/companies/merantix-momentum/ai-full-stack-engineer-berlin-480896",
-        "loc": "Berlin",
+        "title": "Data Engineer - AI Pipelines & DataOps",
+        "company": "Intersnack IT KG",
+        "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-engineer-ai-pipelines-dataops-dusseldorf-56174",
+        "loc": "D\u00fcsseldorf, Nordrhein-Westfalen, Germany",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 100,
+        "timestamp": "2026-12-07 21:19"
+    },
+    {
+        "title": "Senior Platform Engineer (m/w/d)",
+        "company": "Recare Deutschland GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-platform-engineer-berlin-253135",
+        "loc": "Remote job",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 54,
+        "timestamp": "2026-12-07 21:19"
+    },
+    {
+        "title": "Senior Software Engineer / Software Architect \u2013 AI & Cloud (m/w/d)",
+        "company": "ProcuVia AG",
+        "url": "https://www.arbeitnow.com/jobs/companies/procuvia-ag/senior-software-engineer-software-architect-ai-cloud-dusseldorf-33110",
+        "loc": "D\u00fcsseldorf",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-07 05:54"
+        "timestamp": "2026-12-07 21:19"
     },
     {
-        "title": "(FDE)/ AI Solutions Engineer",
-        "company": "Jobgether",
-        "url": "https://www.arbeitnow.com/jobs/companies/jobgether/fde-ai-solutions-engineer-germany-206337",
-        "loc": "Germany",
+        "title": "(Senior) DevOps Engineer (m/w/d)",
+        "company": "HyPlus Technology GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/remote-senior-devops-engineer-ratingen-443137",
+        "loc": "Remote job",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-07 05:54"
+        "tejas_score": 46,
+        "timestamp": "2026-12-07 21:19"
     },
     {
-        "title": "(FDE)/ AI Solutions Engineer",
-        "company": "Jobgether",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/jobgether/fde-ai-solutions-engineer-uk-233791",
-        "loc": "UK",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-07 05:54"
-    },
-    {
-        "title": "Senior Fullstack Software Engineer",
-        "company": "Pigment",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/pigment/senior-fullstack-software-engineer-london-464117",
+        "title": "Senior Data Engineer",
+        "company": "Faculty",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-data-engineer-london-287141",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-07 05:54"
+        "tejas_score": 100,
+        "timestamp": "2026-12-07 21:19"
     },
     {
-        "title": "Data Technical Trainer",
-        "company": "Multiverse",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/multiverse/data-technical-trainer-london-410402",
+        "title": "Founding Engineer",
+        "company": "True Talent Solutions Partners",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-316833",
+        "loc": "England",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 60,
+        "timestamp": "2026-12-07 21:19"
+    },
+    {
+        "title": "Staff Software Engineer, Backend (Identity International)",
+        "company": "Affirm",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/affirm/staff-software-engineer-backend-identity-international-22823",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-07 21:19"
+    },
+    {
+        "title": "Frontier Agent Engineering Manager, Enterprise",
+        "company": "scaleai",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/scaleai/frontier-agent-engineering-manager-enterprise-london-385104",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-07 21:19"
+    },
+    {
+        "title": "Machine Learning Engineering Manager",
+        "company": "Trainline",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/machine-learning-engineering-manager-london-382858",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 100,
+        "timestamp": "2026-12-07 21:19"
+    },
+    {
+        "title": "Lead Data Analytics H/F",
+        "company": "Octopus Energy Group",
+        "url": "https://www.arbeitnow.fr/jobs/companies/octopus-energy-group/lead-data-analytics-h-f-paris-fr-55588",
+        "loc": "Paris (FR)",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-07 05:54"
+        "timestamp": "2026-12-07 21:19"
     },
     {
         "title": "(FDE)/ AI Solutions Engineer",
@@ -81,7 +141,31 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-07 05:54"
+        "timestamp": "2026-12-07 21:19"
+    },
+    {
+        "title": "AI Applied Engineer",
+        "company": "Artefactlinkedin",
+        "url": "https://www.arbeitnow.ch/jobs/companies/artefactlinkedin/ai-applied-engineer-lausanne-vaud-16173",
+        "loc": "Lausanne, Vaud",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-12-07 21:19"
+    },
+    {
+        "title": "AI Applied Engineer",
+        "company": "Artefact",
+        "url": "https://www.arbeitnow.ch/jobs/companies/artefact/ai-applied-engineer-lausanne-vaud-277902",
+        "loc": "Lausanne, Vaud",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-12-07 21:19"
     },
     {
         "title": "(FDE)/ AI Solutions Engineer",
@@ -93,31 +177,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-07 05:54"
-    },
-    {
-        "title": "AI Applied Engineer",
-        "company": "Artefactjobs",
-        "url": "https://www.arbeitnow.ch/jobs/companies/artefactjobs/ai-applied-engineer-lausanne-vaud-459681",
-        "loc": "Lausanne, Vaud",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-07 05:54"
-    },
-    {
-        "title": "Solutions Architect",
-        "company": "databricks",
-        "url": "https://www.arbeitnow.ch/jobs/companies/databricks/solutions-architect-zurich-257088",
-        "loc": "Z\u00fcrich",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 75,
-        "timestamp": "2026-12-07 05:54"
+        "timestamp": "2026-12-07 21:19"
     },
     {
         "title": "Senior AI Full Stack Engineer",
@@ -129,7 +189,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-07 05:54"
+        "timestamp": "2026-12-07 21:19"
     },
     {
         "title": "Enterprise AI Principal - Intelligence Center X - EMEA",
@@ -141,7 +201,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-07 05:54"
+        "timestamp": "2026-12-07 21:19"
     },
     {
         "title": "(FDE)/ AI Solutions Engineer",
@@ -153,19 +213,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-07 05:54"
-    },
-    {
-        "title": "Data Platform Lead",
-        "company": "Finom",
-        "url": "https://www.arbeitnow.nl/jobs/companies/finom/data-platform-lead-481421",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 54,
-        "timestamp": "2026-12-07 05:54"
+        "timestamp": "2026-12-07 21:19"
     },
     {
         "title": "Senior Data Engineer",
@@ -177,6 +225,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-07 05:54"
+        "timestamp": "2026-12-07 21:19"
     }
 ]
