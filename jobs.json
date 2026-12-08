@@ -1,5 +1,41 @@
 [
     {
+        "title": "Enterprise AI & Information Architecture Lead",
+        "company": "Tensordyne",
+        "url": "https://www.arbeitnow.com/jobs/companies/tensordyne/enterprise-ai-information-architecture-lead-munich-163283",
+        "loc": "Munich, Bavaria, Germany",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 83,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "Enterprise AI & Information Architecture Lead",
+        "company": "tensordyne",
+        "url": "https://www.arbeitnow.com/jobs/companies/tensordyne/enterprise-ai-information-architecture-lead-munich-330049",
+        "loc": "Munich",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 83,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "Senior Decision Scientist, Marketing Decision Intelligence",
+        "company": "Vinteden",
+        "url": "https://www.arbeitnow.com/jobs/companies/vinteden/senior-decision-scientist-marketing-decision-intelligence-berlin-377724",
+        "loc": "Berlin",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 60,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
         "title": "AI Engineer - Analytics & End-User Insights",
         "company": "Intersnack IT KG",
         "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/ai-engineer-analytics-end-user-insights-dusseldorf-484424",
@@ -9,7 +45,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 83,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
     },
     {
         "title": "Data Engineer - AI Pipelines & DataOps",
@@ -21,7 +57,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 100,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
     },
     {
         "title": "Senior Platform Engineer (m/w/d)",
@@ -33,7 +69,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 54,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
     },
     {
         "title": "Senior Software Engineer / Software Architect \u2013 AI & Cloud (m/w/d)",
@@ -45,103 +81,115 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
     },
     {
-        "title": "(Senior) DevOps Engineer (m/w/d)",
-        "company": "HyPlus Technology GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/remote-senior-devops-engineer-ratingen-443137",
-        "loc": "Remote job",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-07 21:19"
-    },
-    {
-        "title": "Senior Data Engineer",
-        "company": "Faculty",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-data-engineer-london-287141",
+        "title": "Talent Engineer",
+        "company": "Light Inc",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/light-inc/talent-engineer-london-423406",
         "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 100,
-        "timestamp": "2026-12-07 21:19"
-    },
-    {
-        "title": "Founding Engineer",
-        "company": "True Talent Solutions Partners",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-316833",
-        "loc": "England",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 60,
-        "timestamp": "2026-12-07 21:19"
-    },
-    {
-        "title": "Staff Software Engineer, Backend (Identity International)",
-        "company": "Affirm",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/affirm/staff-software-engineer-backend-identity-international-22823",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-07 21:19"
-    },
-    {
-        "title": "Frontier Agent Engineering Manager, Enterprise",
-        "company": "scaleai",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/scaleai/frontier-agent-engineering-manager-enterprise-london-385104",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-07 21:19"
-    },
-    {
-        "title": "Machine Learning Engineering Manager",
-        "company": "Trainline",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/machine-learning-engineering-manager-london-382858",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 100,
-        "timestamp": "2026-12-07 21:19"
-    },
-    {
-        "title": "Lead Data Analytics H/F",
-        "company": "Octopus Energy Group",
-        "url": "https://www.arbeitnow.fr/jobs/companies/octopus-energy-group/lead-data-analytics-h-f-paris-fr-55588",
-        "loc": "Paris (FR)",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
     },
     {
-        "title": "(FDE)/ AI Solutions Engineer",
-        "company": "Jobgether",
-        "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/fde-ai-solutions-engineer-france-482167",
-        "loc": "France",
+        "title": "Research Engineer",
+        "company": "Relationrx",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/relationrx/research-engineer-london-121463",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "2027 Summer Internship July to Dec (6 Months) - Data Science & Marketing Effectiveness, London",
+        "company": "Ekimetrics",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/ekimetrics/2027-summer-internship-july-to-dec-6-months-data-science-marketing-effectiveness-london-146252",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "2027 Internship (6 Months) - Data Science & Marketing Effectiveness, London",
+        "company": "Ekimetrics",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/ekimetrics/2027-internship-6-months-data-science-marketing-effectiveness-london-481557",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "Tech Lead Data Engineer \u2013 Product Engineering (R&PD)",
+        "company": "Ekimetrics",
+        "url": "https://www.arbeitnow.fr/jobs/companies/ekimetrics/tech-lead-data-engineer-product-engineering-rpd-paris-303429",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 100,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "Senior MLOps Engineer \u2013 R&PD",
+        "company": "Ekimetrics",
+        "url": "https://www.arbeitnow.fr/jobs/companies/ekimetrics/senior-mlops-engineer-rpd-paris-52013",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "Stage - Data Scientist - H/F/X - Janvier 2027",
+        "company": "Veepee",
+        "url": "https://www.arbeitnow.fr/jobs/companies/veepee/stage-data-scientist-janvier-2027-saint-denis-266722",
+        "loc": "Saint-Denis",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "Data Engineer (Zurich or Lausanne, Switzerland)",
+        "company": "Unit8",
+        "url": "https://www.arbeitnow.ch/jobs/companies/unit8/data-engineer-zurich-or-lausanne-switzerland-480703",
+        "loc": "Lausanne, Switzerland",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 54,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "Data Engineer (Zurich or Lausanne, Switzerland)",
+        "company": "Unit8",
+        "url": "https://www.arbeitnow.ch/jobs/companies/unit8/data-engineer-zurich-or-lausanne-switzerland-zurich-417999",
+        "loc": "Z\u00fcrich, Switzerland",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 54,
+        "timestamp": "2026-12-08 09:36"
     },
     {
         "title": "AI Applied Engineer",
@@ -153,7 +201,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
     },
     {
         "title": "AI Applied Engineer",
@@ -165,7 +213,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
     },
     {
         "title": "(FDE)/ AI Solutions Engineer",
@@ -177,43 +225,67 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
     },
     {
-        "title": "Senior AI Full Stack Engineer",
-        "company": "Tomtom",
-        "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-full-stack-engineer-amsterdam-the-netherlands-207347",
-        "loc": "Amsterdam, The Netherlands",
+        "title": "Senior Decision Scientist, Marketing Decision Intelligence",
+        "company": "Vinteden",
+        "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/senior-decision-scientist-marketing-decision-intelligence-amsterdam-78808",
+        "loc": "Amsterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 60,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "Senior Data Engineer - GCP Cloud & Data Platform",
+        "company": "Wypoon",
+        "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/senior-data-engineer-gcp-cloud-data-platform-amsterdam-405634",
+        "loc": "Amsterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 47,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "Python Software Engineer (Candidates Based in the Netherlands)",
+        "company": "Wypoon",
+        "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/python-software-engineer-candidates-based-in-the-netherlands-amsterdam-357450",
+        "loc": "Amsterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 58,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "Machine Learning Engineer \u2013 Cloud | MLOps | GenAI (Relocation provided)",
+        "company": "Wypoon",
+        "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/machine-learning-engineer-cloud-mlops-genai-relocation-provided-amsterdam-126520",
+        "loc": "Amsterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-08 09:36"
+    },
+    {
+        "title": "AI Platform Engineer \u2013 Azure & AI Infrastructure (Relocation Provided)",
+        "company": "Wypoon",
+        "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-platform-engineer-azure-ai-infrastructure-relocation-provided-amsterdam-429921",
+        "loc": "Amsterdam",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-07 21:19"
-    },
-    {
-        "title": "Enterprise AI Principal - Intelligence Center X - EMEA",
-        "company": "Mendix",
-        "url": "https://www.arbeitnow.nl/jobs/companies/mendix/enterprise-ai-principal-intelligence-center-x-emea-rotterdam-50938",
-        "loc": "Rotterdam",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-07 21:19"
-    },
-    {
-        "title": "(FDE)/ AI Solutions Engineer",
-        "company": "Jobgether",
-        "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/fde-ai-solutions-engineer-netherlands-313580",
-        "loc": "Netherlands",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
     },
     {
         "title": "Senior Data Engineer",
@@ -225,6 +297,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-07 21:19"
+        "timestamp": "2026-12-08 09:36"
     }
 ]
