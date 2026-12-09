@@ -9,7 +9,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-08 22:59"
+        "timestamp": "2026-12-09 09:17"
     },
     {
         "title": "Data Engineering Manager, Finance",
@@ -21,91 +21,103 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-08 22:59"
+        "timestamp": "2026-12-09 09:17"
     },
     {
-        "title": "Data Engineer / Cloud Data Platform Engineer (m/w/d)",
-        "company": "group24 AG",
-        "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/data-engineer-cloud-data-platform-engineer-gescher-267274",
-        "loc": "Gescher",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 91,
-        "timestamp": "2026-12-08 22:59"
-    },
-    {
-        "title": "Forward Deployed Engineer",
-        "company": "Hsogroupbv",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/hsogroupbv/forward-deployed-engineer-185893",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-08 22:59"
-    },
-    {
-        "title": "Senior Software Engineer - AI Agents",
-        "company": "iwoca",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/senior-software-engineer-ai-agents-london-305243",
+        "title": "Senior Product Specialist Partner Solutions Architect",
+        "company": "databricks",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-product-specialist-partner-solutions-architect-london-46296",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-08 22:59"
+        "tejas_score": 68,
+        "timestamp": "2026-12-09 09:17"
     },
     {
-        "title": "Confirmed Site Reliability Engineer - GCP",
-        "company": "Doctrine",
-        "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/confirmed-site-reliability-engineer-gcp-paris-477803",
-        "loc": "Paris",
+        "title": "Lead Data Engineer",
+        "company": "sonyinteractiveentertainmentglobal",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/lead-data-engineer-london-117025",
+        "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-08 22:59"
+        "timestamp": "2026-12-09 09:17"
     },
     {
-        "title": "D\u00e9veloppeur BI & Data F/H/X - CDI 39h Copier",
-        "company": "VOLCOM",
-        "url": "https://www.arbeitnow.fr/jobs/companies/volcom/developpeur-bi-data-cdi-39h-copier-anglet-152605",
-        "loc": "Anglet",
+        "title": "Data Scientist - Forecasting",
+        "company": "sonyinteractiveentertainmentglobal",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/data-scientist-forecasting-london-188185",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-09 09:17"
+    },
+    {
+        "title": "Senior Analytics Engineer - UK (Remote)",
+        "company": "Immersivelabs",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/immersivelabs/senior-analytics-engineer-uk-remote-united-kingdom-51456",
+        "loc": "United Kingdom",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-08 22:59"
+        "timestamp": "2026-12-09 09:17"
     },
     {
-        "title": "Data Engineer (Zurich or Lausanne, Switzerland)",
-        "company": "Unit8",
-        "url": "https://www.arbeitnow.ch/jobs/companies/unit8/data-engineer-zurich-or-lausanne-switzerland-480703",
-        "loc": "Lausanne, Switzerland",
+        "title": "Senior Software Engineer - Member of Technical Staff",
+        "company": "Callosum",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/callosum/senior-software-engineer-member-of-technical-staff-london-240282",
+        "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 54,
-        "timestamp": "2026-12-08 22:59"
+        "timestamp": "2026-12-09 09:17"
     },
     {
-        "title": "Data Engineer (Zurich or Lausanne, Switzerland)",
-        "company": "Unit8",
-        "url": "https://www.arbeitnow.ch/jobs/companies/unit8/data-engineer-zurich-or-lausanne-switzerland-zurich-417999",
-        "loc": "Z\u00fcrich, Switzerland",
+        "title": "AI Engineer Internship",
+        "company": "Akur8",
+        "url": "https://www.arbeitnow.fr/jobs/companies/akur8/ai-engineer-internship-paris-191243",
+        "loc": "Paris",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 54,
-        "timestamp": "2026-12-08 22:59"
+        "tejas_score": 60,
+        "timestamp": "2026-12-09 09:17"
+    },
+    {
+        "title": "Senior GenAI Engineer - AI Backbone Community",
+        "company": "Pigment",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pigment/senior-genai-engineer-ai-backbone-community-france-335588",
+        "loc": "France",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-09 09:17"
+    },
+    {
+        "title": "Data & AI Engineer",
+        "company": "My Jewellery",
+        "url": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/data-ai-engineer-s-hertogenbosch-32626",
+        "loc": "'s-Hertogenbosch, Noord-Brabant, Nederland",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 76,
+        "timestamp": "2026-12-09 09:17"
     },
     {
         "title": "Senior Fullstack Developer",
@@ -117,43 +129,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 83,
-        "timestamp": "2026-12-08 22:59"
-    },
-    {
-        "title": "Data Engineer",
-        "company": "Univ\u00e9",
-        "url": "https://www.arbeitnow.nl/jobs/companies/unive/data-engineer-zwolle-137594",
-        "loc": "Zwolle, Overijssel, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-08 22:59"
-    },
-    {
-        "title": "Data Engineer",
-        "company": "Univ\u00e9",
-        "url": "https://www.arbeitnow.nl/jobs/companies/unive/data-engineer-heerenveen-390888",
-        "loc": "Heerenveen, Friesland, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-08 22:59"
-    },
-    {
-        "title": "Senior Decision Scientist, Marketing Decision Intelligence",
-        "company": "Vinteden",
-        "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/senior-decision-scientist-marketing-decision-intelligence-amsterdam-78808",
-        "loc": "Amsterdam",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 60,
-        "timestamp": "2026-12-08 22:59"
+        "timestamp": "2026-12-09 09:17"
     },
     {
         "title": "Senior Data Engineer",
@@ -165,6 +141,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-08 22:59"
+        "timestamp": "2026-12-09 09:17"
     }
 ]
