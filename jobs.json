@@ -1,99 +1,147 @@
 [
     {
-        "title": "Data Scientist, Revenue",
-        "company": "Vinteden",
-        "url": "https://www.arbeitnow.com/jobs/companies/vinteden/data-scientist-revenue-berlin-459235",
+        "title": "Staff Site Reliability Engineer (Wiesbaden, Germany) - Relocation Provided",
+        "company": "Onebrief",
+        "url": "https://www.arbeitnow.com/jobs/companies/onebrief/staff-site-reliability-engineer-wiesbaden-germany-relocation-provided-91818",
+        "loc": "Wiesbaden, Germany",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-10 19:10"
+    },
+    {
+        "title": "Senior Data Engineer (m/w/d) \u2013 Schwerpunkt Databricks",
+        "company": "Windhoff Group",
+        "url": "https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-data-engineer-schwerpunkt-databricks-berlin-185913",
         "loc": "Berlin",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-10 02:15"
-    },
-    {
-        "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-284333",
-        "loc": "Karlsruhe, Baden-W\u00fcrttemberg, Deutschland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-10 02:15"
-    },
-    {
-        "title": "Sales Engineer",
-        "company": "Artemis",
-        "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-sales-engineer-101340",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-10 02:15"
-    },
-    {
-        "title": "Data Engineering Manager",
-        "company": "All Your BI",
-        "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-engineering-manager-berlin-295799",
-        "loc": "Berlin",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-10 02:15"
-    },
-    {
-        "title": "Senior Research Data Scientist",
-        "company": "Roku",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/roku/senior-research-data-scientist-cambridge-24338",
-        "loc": "Cambridge",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-10 02:15"
-    },
-    {
-        "title": "Senior Site Reliability Engineer (SRE)",
-        "company": "Sparta Commodities",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/sparta-commodities/senior-site-reliability-engineer-sre-london-343038",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 54,
-        "timestamp": "2026-12-10 02:15"
-    },
-    {
-        "title": "AI/ML Engineer - Product Info & Content (f/m/d)",
-        "company": "Decathlontechnology",
-        "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/ai-ml-engineer-product-info-content-lille-btwin-village-nord-226666",
-        "loc": "Lille - Btwin Village, Nord",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 100,
-        "timestamp": "2026-12-10 02:15"
+        "timestamp": "2026-12-10 19:10"
     },
     {
-        "title": "Systems & IT Engineer DevOps (w/m/d) 100%",
-        "company": "Papers AG",
-        "url": "https://www.arbeitnow.ch/jobs/companies/papers-ag/systems-it-engineer-100-zug-481346",
-        "loc": "Zug",
+        "title": "Senior Software Engineer, Data Platform",
+        "company": "zetaglobal",
+        "url": "https://www.arbeitnow.com/jobs/companies/zetaglobal/senior-software-engineer-data-platform-berlin-468232",
+        "loc": "Berlin",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 85,
+        "timestamp": "2026-12-10 19:10"
+    },
+    {
+        "title": "Data Engineer",
+        "company": "ocadogroup",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/data-engineer-hatfield-46237",
+        "loc": "Hatfield",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-10 19:10"
+    },
+    {
+        "title": "Data Science Lead",
+        "company": "Elliptic",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/elliptic/data-science-lead-london-united-kingdom-434723",
+        "loc": "London, United Kingdom",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 76,
+        "timestamp": "2026-12-10 19:10"
+    },
+    {
+        "title": "Senior Software Engineer, Data Platform",
+        "company": "zetaglobal",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/zetaglobal/senior-software-engineer-data-platform-london-292861",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 85,
+        "timestamp": "2026-12-10 19:10"
+    },
+    {
+        "title": "Staff Software Engineer, AI Foundations",
+        "company": "tide",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/staff-software-engineer-ai-foundations-442243",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 91,
+        "timestamp": "2026-12-10 19:10"
+    },
+    {
+        "title": "Senior Staff Software Engineer, Agentic Platform",
+        "company": "tide",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/senior-staff-software-engineer-agentic-platform-294239",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 91,
+        "timestamp": "2026-12-10 19:10"
+    },
+    {
+        "title": "D\u00e9veloppeur(se) web senior (Architecte Cloud)",
+        "company": "Quantificare - Quartier Latin",
+        "url": "https://www.arbeitnow.fr/jobs/companies/quantificare-quartier-latin/developpeurse-web-senior-architecte-cloud-biot-494423",
+        "loc": "Biot",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-10 19:10"
+    },
+    {
+        "title": "AI Architect",
+        "company": "Coopers Group AG",
+        "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/ai-architect-zurich-415824",
+        "loc": "Z\u00fcrich",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-10 02:15"
+        "timestamp": "2026-12-10 19:10"
+    },
+    {
+        "title": "Senior Software Engineer (Data Platform, C++)",
+        "company": "Nebius",
+        "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-software-engineer-data-platform-c-amsterdam-225384",
+        "loc": "Amsterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 54,
+        "timestamp": "2026-12-10 19:10"
+    },
+    {
+        "title": "Senior Data Engineering Consultant",
+        "company": "Conflux",
+        "url": "https://www.arbeitnow.nl/jobs/companies/conflux/senior-data-engineering-consultant-utrecht-36825",
+        "loc": "Utrecht, Utrecht, Nederland",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 84,
+        "timestamp": "2026-12-10 19:10"
     },
     {
         "title": "Data Scientist, Revenue",
@@ -105,7 +153,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-10 02:15"
+        "timestamp": "2026-12-10 19:10"
     },
     {
         "title": "(Junior) data-analist financi\u00eble dienstverlening",
@@ -117,7 +165,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-10 02:15"
+        "timestamp": "2026-12-10 19:10"
     },
     {
         "title": "Data Engineer financi\u00eble dienstverlening",
@@ -129,19 +177,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 60,
-        "timestamp": "2026-12-10 02:15"
-    },
-    {
-        "title": "Data Engineering Manager",
-        "company": "All Your BI",
-        "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/remote-data-engineering-manager-rotterdam-130261",
-        "loc": "Remote job",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-10 02:15"
+        "timestamp": "2026-12-10 19:10"
     },
     {
         "title": "Senior Data Engineer",
@@ -153,6 +189,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-10 02:15"
+        "timestamp": "2026-12-10 19:10"
     }
 ]
