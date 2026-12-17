@@ -1,5 +1,17 @@
 [
     {
+        "title": "Senior Software Engineer - AI Platform",
+        "company": "Smartly",
+        "url": "https://www.arbeitnow.com/jobs/companies/smartly/senior-software-engineer-ai-platform-berlin-294830",
+        "loc": "Berlin, Germany",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-17 20:14"
+    },
+    {
         "title": "Data Engineering Manager",
         "company": "All Your BI",
         "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
@@ -9,91 +21,19 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-17 14:49"
+        "timestamp": "2026-12-17 20:14"
     },
     {
-        "title": "Senior Full-Stack Engineer (AI-Native) (m/f/d)",
-        "company": "ZAUBAR",
-        "url": "https://www.arbeitnow.com/jobs/companies/zaubar/senior-full-stack-engineer-ai-native-berlin-141111",
-        "loc": "Berlin",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-17 14:49"
-    },
-    {
-        "title": "Senior TypeScript Engineer: Customer Data Integrations",
-        "company": "Constructor",
-        "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-typescript-engineer-customer-data-integrations-munich-109038",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-17 14:49"
-    },
-    {
-        "title": "Senior Data Scientist - Rankings & Recommendations (all genders)",
-        "company": "Holidu",
-        "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-scientist-rankings-recommendations-all-genders-munich-224471",
-        "loc": "Munich",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 84,
-        "timestamp": "2026-12-17 14:49"
-    },
-    {
-        "title": "Data Scientist \u2013 Mid-level/Senior",
-        "company": "Holidu",
-        "url": "https://www.arbeitnow.com/jobs/companies/holidu/data-scientist-mid-level-senior-munich-254380",
-        "loc": "Munich",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 84,
-        "timestamp": "2026-12-17 14:49"
-    },
-    {
-        "title": "Senior Data Science - Dynamic Pricing & Revenue Management",
-        "company": "Holidu",
-        "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-science-dynamic-pricing-revenue-management-munich-322358",
-        "loc": "Munich",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 84,
-        "timestamp": "2026-12-17 14:49"
-    },
-    {
-        "title": "Senior Platform Engineer - Agentic SDLC",
-        "company": "Obsidiansecurity",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/obsidiansecurity/senior-platform-engineer-agentic-sdlc-sydney-australia-180761",
-        "loc": "Sydney, Australia",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-17 14:49"
-    },
-    {
-        "title": "Senior IT Systems Engineer II",
-        "company": "Carta",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/carta/senior-it-systems-engineer-ii-london-157134",
+        "title": "AI Engineer - Sales and Marketing",
+        "company": "Datacamp",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/datacamp/ai-engineer-sales-and-marketing-london-46224",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-17 14:49"
+        "tejas_score": 91,
+        "timestamp": "2026-12-17 20:14"
     },
     {
         "title": "Machine Learning Engineer for AI Engines",
@@ -105,42 +45,54 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-17 14:49"
+        "timestamp": "2026-12-17 20:14"
     },
     {
-        "title": "Data Engineer, Weather & Geospatial",
-        "company": "Riverkin",
-        "url": "https://www.arbeitnow.ch/jobs/companies/riverkin/data-engineer-weather-geospatial-zurich-167841",
-        "loc": "Z\u00fcrich",
+        "title": "Junior Cloud DevOps Engineer (Azure) (m/w/d)",
+        "company": "itnetX (Switzerland) AG",
+        "url": "https://www.arbeitnow.ch/jobs/companies/itnetx-switzerland-ag/junior-cloud-devops-engineer-azure-opfikon-145006",
+        "loc": "Opfikon",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-17 14:49"
+        "timestamp": "2026-12-17 20:14"
     },
     {
-        "title": "Software Engineer Huisartsenzorg",
-        "company": "PharmaPartners",
-        "url": "https://www.arbeitnow.nl/jobs/companies/pharmapartners/software-engineer-huisartsenzorg-oosterhout-176915",
-        "loc": "Oosterhout, Noord-Brabant, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-17 14:49"
-    },
-    {
-        "title": "Senior Data Engineer Consultant",
-        "company": "Rockfeather",
-        "url": "https://www.arbeitnow.nl/jobs/companies/rockfeather/senior-data-engineer-consultant-rotterdam-319438",
-        "loc": "Rotterdam, Zuid-Holland, Netherlands",
+        "title": "Software Engineer - Backend/DevOps (Full-time)",
+        "company": "Dufour Aerospace",
+        "url": "https://www.arbeitnow.ch/jobs/companies/dufour-aerospace/software-engineer-backend-devops-full-time-dubendorf-20955",
+        "loc": "D\u00fcbendorf",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-17 14:49"
+        "timestamp": "2026-12-17 20:14"
+    },
+    {
+        "title": "Data Engineer(AI) - 6 to 12 Months Contract",
+        "company": "Belmont Lavan Ltd",
+        "url": "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/data-engineerai-6-to-12-months-contract-veldhoven-371201",
+        "loc": "Veldhoven, Netherlands",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-17 20:14"
+    },
+    {
+        "title": "Senior DevOps Engineer",
+        "company": "Polarsteps",
+        "url": "https://www.arbeitnow.nl/jobs/companies/polarsteps/senior-devops-engineer-amsterdam-317815",
+        "loc": "Amsterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-12-17 20:14"
     }
 ]
