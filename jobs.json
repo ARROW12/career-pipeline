@@ -1,231 +1,111 @@
 [
     {
-        "title": "Senior Python Backend Engineer (m/f/x)",
-        "company": "Makersite GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-410738",
+        "title": "Data Engineering Manager",
+        "company": "All Your BI",
+        "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
         "loc": "Remote job",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 50,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Machine Learning Engineer (m/f/d)",
-        "company": "Hilobyaktiia",
-        "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102",
-        "loc": "Germany",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "AI Analytics Engineer (m/f/x)",
-        "company": "FINN",
-        "url": "https://www.arbeitnow.com/jobs/companies/finn/ai-analytics-engineer-germany-156799",
-        "loc": "Germany",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-17 04:27"
+        "timestamp": "2026-12-17 14:49"
     },
     {
-        "title": "Senior Data Engineer (w/m/d) - Berlin",
-        "company": "Arsipa GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540",
-        "loc": "Homeoffice",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Data Engineer - Stuttgart",
-        "company": "Agile Defense",
-        "url": "https://www.arbeitnow.com/jobs/companies/agile-defense/data-engineer-stuttgart-stuttgart-germany-39430",
-        "loc": "Stuttgart, Germany",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 84,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Senior Applied AI Engineer (m/w/d)",
-        "company": "Artefactlinkedin",
-        "url": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-498438",
-        "loc": "Berlin, Berlin; Hamburg, Hamburg; M\u00fcnchen, Bavaria",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 98,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Junior Applied AI Engineer (m/w/d)",
-        "company": "Artefactlinkedin",
-        "url": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-29645",
-        "loc": "Berlin, Berlin; Hamburg, Hamburg; M\u00fcnchen, Bavaria",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 98,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Senior Applied AI Engineer (m/w/d)",
-        "company": "Artefact",
-        "url": "https://www.arbeitnow.com/jobs/companies/artefact/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-451360",
-        "loc": "Berlin, Berlin; Hamburg, Hamburg; M\u00fcnchen, Bavaria",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 98,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Junior Applied AI Engineer (m/w/d)",
-        "company": "Artefact",
-        "url": "https://www.arbeitnow.com/jobs/companies/artefact/junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-467438",
-        "loc": "Berlin, Berlin; Hamburg, Hamburg; M\u00fcnchen, Bavaria",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 98,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Staff Forward Deployed Engineer",
-        "company": "databricks",
-        "url": "https://www.arbeitnow.com/jobs/companies/databricks/staff-forward-deployed-engineer-berlin-munich-361346",
-        "loc": "Berlin; Munich",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Solutions Architect, CustomerLake",
-        "company": "databricks",
-        "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-customerlake-berlin-munich-388409",
-        "loc": "Berlin; Munich",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 76,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Data Engineer",
-        "company": "Kayak",
-        "url": "https://www.arbeitnow.com/jobs/companies/kayak/data-engineer-berlin-47325",
-        "loc": "Berlin Office",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Working Student AI Software Engineer, LangChain (all genders)",
-        "company": "Thorit",
-        "url": "https://www.arbeitnow.com/jobs/companies/thorit/working-student-ai-software-engineer-langchain-all-genders-boblingen-370191",
-        "loc": "B\u00f6blingen Headquater",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Senior Security Engineer (f/x/d)",
-        "company": "Enpal",
-        "url": "https://www.arbeitnow.com/jobs/companies/enpal/senior-security-engineer-berlin-229030",
+        "title": "Senior Full-Stack Engineer (AI-Native) (m/f/d)",
+        "company": "ZAUBAR",
+        "url": "https://www.arbeitnow.com/jobs/companies/zaubar/senior-full-stack-engineer-ai-native-berlin-141111",
         "loc": "Berlin",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-17 04:27"
+        "tejas_score": 68,
+        "timestamp": "2026-12-17 14:49"
     },
     {
-        "title": "Principal Engineer",
-        "company": "Coreweaveu",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/principal-engineer-london-42529",
+        "title": "Senior TypeScript Engineer: Customer Data Integrations",
+        "company": "Constructor",
+        "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-typescript-engineer-customer-data-integrations-munich-109038",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-17 14:49"
+    },
+    {
+        "title": "Senior Data Scientist - Rankings & Recommendations (all genders)",
+        "company": "Holidu",
+        "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-scientist-rankings-recommendations-all-genders-munich-224471",
+        "loc": "Munich",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 84,
+        "timestamp": "2026-12-17 14:49"
+    },
+    {
+        "title": "Data Scientist \u2013 Mid-level/Senior",
+        "company": "Holidu",
+        "url": "https://www.arbeitnow.com/jobs/companies/holidu/data-scientist-mid-level-senior-munich-254380",
+        "loc": "Munich",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 84,
+        "timestamp": "2026-12-17 14:49"
+    },
+    {
+        "title": "Senior Data Science - Dynamic Pricing & Revenue Management",
+        "company": "Holidu",
+        "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-science-dynamic-pricing-revenue-management-munich-322358",
+        "loc": "Munich",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 84,
+        "timestamp": "2026-12-17 14:49"
+    },
+    {
+        "title": "Senior Platform Engineer - Agentic SDLC",
+        "company": "Obsidiansecurity",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/obsidiansecurity/senior-platform-engineer-agentic-sdlc-sydney-australia-180761",
+        "loc": "Sydney, Australia",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-17 14:49"
+    },
+    {
+        "title": "Senior IT Systems Engineer II",
+        "company": "Carta",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/carta/senior-it-systems-engineer-ii-london-157134",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 69,
-        "timestamp": "2026-12-17 04:27"
+        "tejas_score": 46,
+        "timestamp": "2026-12-17 14:49"
     },
     {
-        "title": "Machine Learning Engineer (m/f/d)",
-        "company": "Hilobyaktiia",
-        "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805",
-        "loc": "France",
+        "title": "Machine Learning Engineer for AI Engines",
+        "company": "Qonto",
+        "url": "https://www.arbeitnow.fr/jobs/companies/qonto/machine-learning-engineer-for-ai-engines-paris-498538",
+        "loc": "Paris, France",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Analytics Engineer",
-        "company": "360Learning",
-        "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-analytics-engineer-352840",
-        "loc": "Paris, Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Solutions Architect, CustomerLake",
-        "company": "databricks",
-        "url": "https://www.arbeitnow.fr/jobs/companies/databricks/solutions-architect-customerlake-paris-491846",
-        "loc": "Paris",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 76,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-        "company": "databricks",
-        "url": "https://www.arbeitnow.fr/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-paris-497320",
-        "loc": "Paris",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 91,
-        "timestamp": "2026-12-17 04:27"
+        "tejas_score": 61,
+        "timestamp": "2026-12-17 14:49"
     },
     {
         "title": "Data Engineer, Weather & Geospatial",
@@ -237,7 +117,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-17 04:27"
+        "timestamp": "2026-12-17 14:49"
     },
     {
         "title": "Software Engineer Huisartsenzorg",
@@ -249,7 +129,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-17 04:27"
+        "timestamp": "2026-12-17 14:49"
     },
     {
         "title": "Senior Data Engineer Consultant",
@@ -261,18 +141,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-17 04:27"
-    },
-    {
-        "title": "AWS/Azure Cloud Engineer",
-        "company": "Friday Recruitment",
-        "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/aws-azure-cloud-engineer-amersfoort-347605",
-        "loc": "Amersfoort, Utrecht, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 73,
-        "timestamp": "2026-12-17 04:27"
+        "timestamp": "2026-12-17 14:49"
     }
 ]
