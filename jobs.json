@@ -1,87 +1,171 @@
 [
     {
-        "title": "Senior Backend Engineer - Platform (Developer Experience)",
-        "company": "Taktile",
-        "url": "https://www.arbeitnow.com/jobs/companies/taktile/senior-backend-engineer-platform-developer-experience-berlin-218114",
-        "loc": "Berlin Office",
+        "title": "Senior Backend Engineer - Marketing Automation (all genders)",
+        "company": "hellofresh",
+        "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-backend-engineer-marketing-automation-all-genders-berlin-berlin-408463",
+        "loc": "Berlin, Berlin",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-18 10:16"
+        "tejas_score": 45,
+        "timestamp": "2026-12-18 17:18"
     },
     {
-        "title": "Senior Platform Engineer",
-        "company": "AMBOSS",
-        "url": "https://www.arbeitnow.com/jobs/companies/amboss/senior-platform-engineer-berlin-104686",
-        "loc": "Berlin",
+        "title": "Solutions Architect - Digital Natives and Startups",
+        "company": "databricks",
+        "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-digital-natives-and-startups-berlin-munich-478988",
+        "loc": "Berlin; Munich",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-18 10:16"
+        "tejas_score": 68,
+        "timestamp": "2026-12-18 17:18"
     },
     {
-        "title": "Senior Software Engineer, AI Platform Engineering (m/f/d)",
-        "company": "autoscout24",
-        "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472",
-        "loc": "Remote",
+        "title": "Data Scientist",
+        "company": "Superhuman",
+        "url": "https://www.arbeitnow.com/jobs/companies/superhuman/data-scientist-berlin-499393",
+        "loc": "Hub - Berlin",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-18 10:16"
+        "timestamp": "2026-12-18 17:18"
     },
     {
-        "title": "Applied Value Engineer - AI and Pre-Sales Consultant",
-        "company": "celonis",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/celonis/applied-value-engineer-ai-and-pre-sales-consultant-london-326048",
+        "title": "Python AI Dev Engineer (Contract)",
+        "company": "Xdesign",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/python-ai-dev-engineer-contract-481806",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 66,
+        "timestamp": "2026-12-18 17:18"
+    },
+    {
+        "title": "Python AI Cloud Engineer (Contract)",
+        "company": "Xdesign",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/python-ai-cloud-engineer-contract-269979",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 66,
+        "timestamp": "2026-12-18 17:18"
+    },
+    {
+        "title": "Principal Software Engineer (Hybrid)",
+        "company": "8Thlightrebuild",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/8thlightrebuild/principal-software-engineer-hybrid-london-67670",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-18 10:16"
+        "timestamp": "2026-12-18 17:18"
     },
     {
-        "title": "Cloud Solution Architect",
-        "company": "Hsogroupbv",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/hsogroupbv/cloud-solution-architect-378860",
+        "title": "Lead Software Engineer (Hybrid)",
+        "company": "8Thlightrebuild",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/8thlightrebuild/lead-software-engineer-hybrid-london-147444",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-18 17:18"
+    },
+    {
+        "title": "Senior Forward Deployed Engineer (Full Stack Engineer)",
+        "company": "databricks",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-forward-deployed-engineer-full-stack-engineer-london-168149",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-12-18 17:18"
+    },
+    {
+        "title": "SQL Developer \u2013 AI Prompting & Context Engineering",
+        "company": "Bromcom Computers Plc",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
+        "loc": "Remote job",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 73,
+        "timestamp": "2026-12-18 17:18"
+    },
+    {
+        "title": "Senior Software Engineer",
+        "company": "dept",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/dept/senior-software-engineer-31797",
         "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-18 10:16"
+        "tejas_score": 53,
+        "timestamp": "2026-12-18 17:18"
     },
     {
-        "title": "Senior/Staff Backend Engineer (London, Hybrid)",
-        "company": "Dualentry",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/dualentry/senior-staff-backend-engineer-london-hybrid-448609",
-        "loc": "London, UK (Hybrid)",
+        "title": "AI Engineer Traineeship",
+        "company": "dept",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/dept/ai-engineer-traineeship-netherlands-284383",
+        "loc": "Netherlands",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-18 10:16"
+        "tejas_score": 53,
+        "timestamp": "2026-12-18 17:18"
     },
     {
-        "title": "Data Engineer",
-        "company": "Elevenlabs",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/data-engineer-united-kingdom-393020",
-        "loc": "United Kingdom",
+        "title": "Software Engineer",
+        "company": "Artefact",
+        "url": "https://www.arbeitnow.fr/jobs/companies/artefact/software-engineer-9th-arrondissement-of-paris-75009-paris-109233",
+        "loc": "9th arrondissement of Paris, 75009, Paris",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-18 10:16"
+        "tejas_score": 68,
+        "timestamp": "2026-12-18 17:18"
+    },
+    {
+        "title": "Sr. Manager, Field Engineering - CustomerLake",
+        "company": "databricks",
+        "url": "https://www.arbeitnow.fr/jobs/companies/databricks/sr-manager-field-engineering-customerlake-paris-130391",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 76,
+        "timestamp": "2026-12-18 17:18"
+    },
+    {
+        "title": "Senior AI Engineer \u2013 Python, RAG, Azure & LLMOps",
+        "company": "PROSTAFF Schweiz GmbH",
+        "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-ai-engineer-python-rag-azure-llmops-zurich-23188",
+        "loc": "Z\u00fcrich",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 55,
+        "timestamp": "2026-12-18 17:18"
     },
     {
         "title": "Machine Learning Engineer (m/f/d)",
@@ -93,7 +177,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-18 10:16"
+        "timestamp": "2026-12-18 17:18"
     },
     {
         "title": "Technical Support Engineer (L1/Frontline Support), Europe",
@@ -105,42 +189,30 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-18 10:16"
+        "timestamp": "2026-12-18 17:18"
     },
     {
-        "title": "Senior Data Scientist / ML Engineer",
-        "company": "Cloudbedsthirdpartyboard",
-        "url": "https://www.arbeitnow.ch/jobs/companies/cloudbedsthirdpartyboard/senior-data-scientist-ml-engineer-284166",
-        "loc": "Remote",
+        "title": "Forward Deployed Engineer - full Stack",
+        "company": "databricks",
+        "url": "https://www.arbeitnow.nl/jobs/companies/databricks/forward-deployed-engineer-full-stack-amsterdam-488717",
+        "loc": "Amsterdam",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 69,
-        "timestamp": "2026-12-18 10:16"
+        "tejas_score": 68,
+        "timestamp": "2026-12-18 17:18"
     },
     {
-        "title": "Junior Cloud DevOps Engineer (Azure) (m/w/d)",
-        "company": "itnetX (Switzerland) AG",
-        "url": "https://www.arbeitnow.ch/jobs/companies/itnetx-switzerland-ag/junior-cloud-devops-engineer-azure-opfikon-145006",
-        "loc": "Opfikon",
+        "title": "AI Engineer Traineeship",
+        "company": "dept",
+        "url": "https://www.arbeitnow.nl/jobs/companies/dept/ai-engineer-traineeship-united-kingdom-227144",
+        "loc": "United Kingdom",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-18 10:16"
-    },
-    {
-        "title": "Software Engineer - Backend/DevOps (Full-time)",
-        "company": "Dufour Aerospace",
-        "url": "https://www.arbeitnow.ch/jobs/companies/dufour-aerospace/software-engineer-backend-devops-full-time-dubendorf-20955",
-        "loc": "D\u00fcbendorf",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-18 10:16"
+        "tejas_score": 53,
+        "timestamp": "2026-12-18 17:18"
     }
 ]
