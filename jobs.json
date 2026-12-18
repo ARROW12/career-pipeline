@@ -1,5 +1,17 @@
 [
     {
+        "title": "Senior Software Engineer, AI Platform Engineering (m/f/d)",
+        "company": "autoscout24",
+        "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-18 03:44"
+    },
+    {
         "title": "Senior Software Engineer - AI Platform",
         "company": "Smartly",
         "url": "https://www.arbeitnow.com/jobs/companies/smartly/senior-software-engineer-ai-platform-berlin-294830",
@@ -9,31 +21,43 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-17 20:14"
+        "timestamp": "2026-12-18 03:44"
     },
     {
-        "title": "Data Engineering Manager",
-        "company": "All Your BI",
-        "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
-        "loc": "Remote job",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-17 20:14"
-    },
-    {
-        "title": "AI Engineer - Sales and Marketing",
-        "company": "Datacamp",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/datacamp/ai-engineer-sales-and-marketing-london-46224",
+        "title": "Data Analytics Engineer",
+        "company": "Sahajsoftware",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sahajsoftware/data-analytics-engineer-london-257222",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 91,
-        "timestamp": "2026-12-17 20:14"
+        "tejas_score": 83,
+        "timestamp": "2026-12-18 03:44"
+    },
+    {
+        "title": "Senior Data Scientist / ML Engineer",
+        "company": "Cloudbedsthirdpartyboard",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/cloudbedsthirdpartyboard/senior-data-scientist-ml-engineer-161128",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 69,
+        "timestamp": "2026-12-18 03:44"
+    },
+    {
+        "title": "Staff Data Analyst, Marketing",
+        "company": "Quince",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/quince/staff-data-analyst-marketing-london-248944",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-18 03:44"
     },
     {
         "title": "Machine Learning Engineer for AI Engines",
@@ -45,7 +69,31 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-17 20:14"
+        "timestamp": "2026-12-18 03:44"
+    },
+    {
+        "title": "Technical Support Engineer (L1/Frontline Support), Europe",
+        "company": "Databento",
+        "url": "https://www.arbeitnow.ch/jobs/companies/databento/technical-support-engineer-l1-frontline-support-europe-switzerland-316869",
+        "loc": "Switzerland",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-18 03:44"
+    },
+    {
+        "title": "Senior Data Scientist / ML Engineer",
+        "company": "Cloudbedsthirdpartyboard",
+        "url": "https://www.arbeitnow.ch/jobs/companies/cloudbedsthirdpartyboard/senior-data-scientist-ml-engineer-284166",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 69,
+        "timestamp": "2026-12-18 03:44"
     },
     {
         "title": "Junior Cloud DevOps Engineer (Azure) (m/w/d)",
@@ -57,7 +105,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-17 20:14"
+        "timestamp": "2026-12-18 03:44"
     },
     {
         "title": "Software Engineer - Backend/DevOps (Full-time)",
@@ -69,7 +117,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-17 20:14"
+        "timestamp": "2026-12-18 03:44"
     },
     {
         "title": "Data Engineer(AI) - 6 to 12 Months Contract",
@@ -81,7 +129,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-17 20:14"
+        "timestamp": "2026-12-18 03:44"
     },
     {
         "title": "Senior DevOps Engineer",
@@ -93,6 +141,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-17 20:14"
+        "timestamp": "2026-12-18 03:44"
     }
 ]
