@@ -9,7 +9,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Senior Data Scientist, Supply",
@@ -21,7 +21,31 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
+    },
+    {
+        "title": "Senior AI Engineer",
+        "company": "Map",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/map/senior-ai-engineer-london-303863",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-20 09:52"
+    },
+    {
+        "title": "Founding Engineer",
+        "company": "True Talent Solutions Partners",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-473940",
+        "loc": "England",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Principal Data Engineer",
@@ -33,7 +57,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 69,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Senior Data Analyst",
@@ -45,67 +69,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-20 03:26"
-    },
-    {
-        "title": "Lead Full Stack Engineer",
-        "company": "Akersystems",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-full-stack-engineer-363689",
-        "loc": "Remote/Home Based",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-20 03:26"
-    },
-    {
-        "title": "Software Engineering Manager - Core Technology",
-        "company": "Aisi",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/aisi/software-engineering-manager-core-technology-london-401144",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-20 03:26"
-    },
-    {
-        "title": "Senior Scientific Software Engineer",
-        "company": "Recursionpharmaceuticals",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/recursionpharmaceuticals/senior-scientific-software-engineer-milton-park-203961",
-        "loc": "Milton Park",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-20 03:26"
-    },
-    {
-        "title": "Senior Scientific Software Engineer",
-        "company": "Recursionpharmaceuticals",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/recursionpharmaceuticals/senior-scientific-software-engineer-milton-park-368329",
-        "loc": "Milton Park",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-20 03:26"
-    },
-    {
-        "title": "Senior DevOps Engineer - PDEGO",
-        "company": "sonymusicentertainment",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonymusicentertainment/senior-devops-engineer-pdego-london-261047",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Senior back-end engineer",
@@ -117,7 +81,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Senior Data Engineer",
@@ -129,7 +93,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Digital United eCommerce - Sr Analytics Engineer (f/m/d)",
@@ -141,7 +105,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 83,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "AI Engineer, Agentic Software Development",
@@ -153,7 +117,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "AI Engineer, Agentic Software Development",
@@ -165,7 +129,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Site Reliability Engineer / Linux Systems Engineer",
@@ -177,7 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Senior AI Engineer \u2013 Python, RAG, Azure & LLMOps",
@@ -189,7 +153,19 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 55,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
+    },
+    {
+        "title": "Python Backend Engineer",
+        "company": "Teampicnic",
+        "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/python-backend-engineer-amsterdam-166235",
+        "loc": "Amsterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 80,
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Senior Python Engineer, New Agentic Product",
@@ -201,7 +177,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 58,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Senior Data Scientist, Supply",
@@ -213,7 +189,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     },
     {
         "title": "Staff Backend Engineer \u2013 Real-Time Video",
@@ -225,6 +201,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-20 03:26"
+        "timestamp": "2026-12-20 09:52"
     }
 ]
