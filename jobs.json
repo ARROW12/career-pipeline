@@ -1,75 +1,111 @@
 [
     {
-        "title": "Senior Software Engineer - AI/ML",
-        "company": "mitratech",
-        "url": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227",
+        "title": "Lead Solutions Architect",
+        "company": "databricks",
+        "url": "https://www.arbeitnow.com/jobs/companies/databricks/lead-solutions-architect-munich-334634",
+        "loc": "Munich",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 60,
+        "timestamp": "2026-12-20 16:44"
+    },
+    {
+        "title": "Senior Technical Project Manager \u2013 Databricks Client Projects (m/f/d)",
+        "company": "Ultratendency",
+        "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-technical-project-manager-databricks-client-projects-magdeburg-saxony-anhalt-109587",
+        "loc": "Magdeburg, Saxony-Anhalt",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 100,
+        "timestamp": "2026-12-20 16:44"
+    },
+    {
+        "title": "Data Engineer (m/f/*)",
+        "company": "Ultratendency",
+        "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/data-engineer-m-f-magdeburg-saxony-anhalt-384250",
+        "loc": "Magdeburg, Saxony-Anhalt",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 77,
+        "timestamp": "2026-12-20 16:44"
+    },
+    {
+        "title": "Data Platform Lead",
+        "company": "Finom",
+        "url": "https://www.arbeitnow.com/jobs/companies/finom/data-platform-lead-110310",
         "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 54,
+        "timestamp": "2026-12-20 16:44"
+    },
+    {
+        "title": "Management Berater:in - AI & Data (m/w/d)",
+        "company": "alixpartners",
+        "url": "https://www.arbeitnow.com/jobs/companies/alixpartners/management-beraterin-ai-data-439367",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-12-20 16:44"
+    },
+    {
+        "title": "Infrastructure Engineer, Data",
+        "company": "Telnyx",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/telnyx/infrastructure-engineer-data-london-48914",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-20 16:44"
+    },
+    {
+        "title": "Associate, Data Engineering, UK (Entry Level)",
+        "company": "wppmedia",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-data-engineering-uk-entry-level-london-219692",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-20 16:44"
+    },
+    {
+        "title": "AI Systems Engineer",
+        "company": "Menlosecurity",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/ai-systems-engineer-bracknell-252863",
+        "loc": "EMEA - U.K.",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     },
     {
-        "title": "Senior Data Scientist, Supply",
-        "company": "Vinteden",
-        "url": "https://www.arbeitnow.com/jobs/companies/vinteden/senior-data-scientist-supply-berlin-222659",
-        "loc": "Berlin",
+        "title": "Senior Engineer II, Chromium",
+        "company": "Menlosecurity",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/senior-engineer-ii-chromium-emea-distributed-uk-318671",
+        "loc": "EMEA - Distributed (UK)",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-20 09:52"
-    },
-    {
-        "title": "Senior AI Engineer",
-        "company": "Map",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/map/senior-ai-engineer-london-303863",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-20 09:52"
-    },
-    {
-        "title": "Founding Engineer",
-        "company": "True Talent Solutions Partners",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-473940",
-        "loc": "England",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-20 09:52"
-    },
-    {
-        "title": "Principal Data Engineer",
-        "company": "Baringa",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 69,
-        "timestamp": "2026-12-20 09:52"
-    },
-    {
-        "title": "Senior Data Analyst",
-        "company": "loveholidays",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/loveholidays/senior-data-analyst-london-336933",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-20 09:52"
+        "tejas_score": 76,
+        "timestamp": "2026-12-20 16:44"
     },
     {
         "title": "Senior back-end engineer",
@@ -81,7 +117,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     },
     {
         "title": "Senior Data Engineer",
@@ -93,7 +129,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     },
     {
         "title": "Digital United eCommerce - Sr Analytics Engineer (f/m/d)",
@@ -105,7 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 83,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     },
     {
         "title": "AI Engineer, Agentic Software Development",
@@ -117,7 +153,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     },
     {
         "title": "AI Engineer, Agentic Software Development",
@@ -129,19 +165,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-20 09:52"
-    },
-    {
-        "title": "Site Reliability Engineer / Linux Systems Engineer",
-        "company": "Intetics 2",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/site-reliability-engineer-linux-systems-engineer-strasbourg-175835",
-        "loc": "Strasbourg, France",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     },
     {
         "title": "Senior AI Engineer \u2013 Python, RAG, Azure & LLMOps",
@@ -153,7 +177,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 55,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     },
     {
         "title": "Python Backend Engineer",
@@ -165,7 +189,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 80,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     },
     {
         "title": "Senior Python Engineer, New Agentic Product",
@@ -177,7 +201,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 58,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     },
     {
         "title": "Senior Data Scientist, Supply",
@@ -189,7 +213,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     },
     {
         "title": "Staff Backend Engineer \u2013 Real-Time Video",
@@ -201,6 +225,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-20 09:52"
+        "timestamp": "2026-12-20 16:44"
     }
 ]
