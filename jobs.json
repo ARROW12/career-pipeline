@@ -1,5 +1,17 @@
 [
     {
+        "title": "Senior Microsoft Fabric Architect (all genders)",
+        "company": "KI group GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/ki-group-gmbh/senior-microsoft-fabric-architect-all-genders-cologne-117372",
+        "loc": "Cologne",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-23 04:36"
+    },
+    {
         "title": "Data Reliability Engineer (TrustFlow)",
         "company": "All Your BI",
         "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-reliability-engineer-trustflow-berlin-56027",
@@ -9,31 +21,91 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-22 21:13"
+        "timestamp": "2026-12-23 04:36"
     },
     {
-        "title": "Senior DevOps Engineer",
-        "company": "sustaind GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024",
-        "loc": "Berlin",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-22 21:13"
-    },
-    {
-        "title": "Marketing Insight & Analytics Lead - 9 Month FTC",
-        "company": "Moneybox",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/moneybox/marketing-insight-analytics-lead-9-month-ftc-london-267227",
+        "title": "Organic Discovery, Growth Engineer",
+        "company": "Lovable",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/lovable/organic-discovery-growth-engineer-london-139307",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 60,
-        "timestamp": "2026-12-22 21:13"
+        "tejas_score": 46,
+        "timestamp": "2026-12-23 04:36"
+    },
+    {
+        "title": "Senior/Lead Platform Engineer - Remote (Europe)",
+        "company": "Mimica",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/mimica/senior-lead-platform-engineer-remote-europe-348403",
+        "loc": "Europe",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-23 04:36"
+    },
+    {
+        "title": "Senior/Lead Platform Engineer - Remote (UK)",
+        "company": "Mimica",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/mimica/senior-lead-platform-engineer-remote-uk-london-413893",
+        "loc": "United Kingdom",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-23 04:36"
+    },
+    {
+        "title": "Lead Software Engineer (F/H)",
+        "company": "ILLUIN Technology",
+        "url": "https://www.arbeitnow.fr/jobs/companies/illuin-technology/lead-software-engineer-f-h-puteaux-365049",
+        "loc": "Paris La D\u00e9fense",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-23 04:36"
+    },
+    {
+        "title": "Data Analyst Intern",
+        "company": "Outsight",
+        "url": "https://www.arbeitnow.fr/jobs/companies/outsight/data-analyst-intern-paris-313550",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-23 04:36"
+    },
+    {
+        "title": "Cloud FinOps Engineering Intern",
+        "company": "Outsight",
+        "url": "https://www.arbeitnow.fr/jobs/companies/outsight/cloud-finops-engineering-intern-paris-133332",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-23 04:36"
+    },
+    {
+        "title": "Backend Engineer - Execution & Insights",
+        "company": "Loftorbital",
+        "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/backend-engineer-execution-insights-toulouse-occitanie-300983",
+        "loc": "Toulouse, Occitanie",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-23 04:36"
     },
     {
         "title": "Senior Software Engineer (f/m/d)- AI Services",
@@ -45,7 +117,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-22 21:13"
+        "timestamp": "2026-12-23 04:36"
     },
     {
         "title": "Senior Machine Learning Engineer",
@@ -57,18 +129,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-22 21:13"
-    },
-    {
-        "title": "Business Intelligence Data Architect",
-        "company": "Contentstack",
-        "url": "https://www.arbeitnow.nl/jobs/companies/contentstack/business-intelligence-data-architect-149212",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 60,
-        "timestamp": "2026-12-22 21:13"
+        "timestamp": "2026-12-23 04:36"
     }
 ]
