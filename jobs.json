@@ -1,5 +1,17 @@
 [
     {
+        "title": "Applied AI Engineer",
+        "company": "Resonance",
+        "url": "https://www.arbeitnow.com/jobs/companies/resonance/applied-ai-engineer-berlin-5119",
+        "loc": "Berlin",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-24 20:59"
+    },
+    {
         "title": "Duales Studium Wirtschaftsinformatik - Data Engineering (m/w/d)",
         "company": "SkelTech  GmbH",
         "url": "https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/duales-studium-wirtschaftsinformatik-data-engineering-frechen-176605",
@@ -9,7 +21,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 60,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Senior Ruby Backend Engineer \u2013 Path to Backend Team Lead (m/w/d)",
@@ -21,7 +33,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Agentic Databricks Engineer \u2013 Data Engineering (m/f/d)",
@@ -33,7 +45,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 100,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Senior DevOps Engineer (f/m/d)",
@@ -45,7 +57,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Manager Data & Analytics (f/m/d)",
@@ -57,7 +69,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Data & Backend Software Engineer (f/m/d)",
@@ -69,7 +81,31 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
+    },
+    {
+        "title": "Senior Solutions Engineer, Enterprise",
+        "company": "Tailscale",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/tailscale/senior-solutions-engineer-enterprise-19375",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 69,
+        "timestamp": "2026-12-24 20:59"
+    },
+    {
+        "title": "Applied AI Engineer",
+        "company": "Resonance",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/applied-ai-engineer-london-301075",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Senior Analytics Engineer I",
@@ -81,19 +117,19 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
-        "title": "Data Engineering Lead / Manager",
-        "company": "Manygroup",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-168293",
-        "loc": "London",
+        "title": "Data Engineer",
+        "company": "European Dynamics",
+        "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
+        "loc": "Paris, France",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-24 15:21"
+        "tejas_score": 84,
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Solutions Architect Greenfield Enterprise France",
@@ -105,7 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 75,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Forward Deployed Engineer \u2013 Google Cloud & Gemini Enterprise",
@@ -117,7 +153,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 91,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Forward Deployed Engineer \u2013 Anthropic & Claude",
@@ -129,7 +165,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 98,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Forward Deployed Engineer \u2013 Agentic AI",
@@ -141,7 +177,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 75,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "AI Software Engineer (F/H/NB)",
@@ -153,7 +189,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "AI Software Engineer (F/H/NB)",
@@ -165,7 +201,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Software Engineer E-Commerce (m/w)",
@@ -177,7 +213,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Senior AI Architect",
@@ -189,7 +225,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 60,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Lead AI Architect (Manager)",
@@ -201,31 +237,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 60,
-        "timestamp": "2026-12-24 15:21"
-    },
-    {
-        "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
-        "company": "Imnoo AG",
-        "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
-        "loc": "Remote job",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-24 15:21"
-    },
-    {
-        "title": "Senior Anwendungsentwickler / BizDevOps Engineer (m/w/d) (Ref.Nr.: 48671)",
-        "company": "Wavestone Germany AG",
-        "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-anwendungsentwickler-bizdevops-engineer-refnr-48671-bern-215960",
-        "loc": "Bern",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     },
     {
         "title": "Data Analyst",
@@ -237,6 +249,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-24 15:21"
+        "timestamp": "2026-12-24 20:59"
     }
 ]
