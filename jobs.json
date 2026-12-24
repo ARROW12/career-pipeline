@@ -1,39 +1,51 @@
 [
     {
-        "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-379961",
-        "loc": "Karlsruhe, Baden-W\u00fcrttemberg, Deutschland",
+        "title": "Senior Data & Analytics Engineer (m/f/d)",
+        "company": "Agilerobotsse",
+        "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-data-analytics-engineer-munich-bavaria-375895",
+        "loc": "Munich, Bavaria",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 77,
+        "timestamp": "2026-12-24 04:41"
+    },
+    {
+        "title": "Forward Deployed Engineer (UK)",
+        "company": "Sayari",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sayari/forward-deployed-engineer-uk-london-387484",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 76,
+        "timestamp": "2026-12-24 04:41"
+    },
+    {
+        "title": "Software & Analytics Engineer",
+        "company": "Resilience Care",
+        "url": "https://www.arbeitnow.fr/jobs/companies/resilience-care/software-analytics-engineer-paris-161183",
+        "loc": "Paris",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-23 21:00"
+        "timestamp": "2026-12-24 04:41"
     },
     {
-        "title": "Data Analytics Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-345441",
-        "loc": "Homeoffice",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 69,
-        "timestamp": "2026-12-23 21:00"
-    },
-    {
-        "title": "AI Engineer, UK",
-        "company": "Distyl",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/distyl/ai-engineer-uk-london-uk-393814",
-        "loc": "London, UK",
+        "title": "Senior Site Reliability Engineer (SRE)",
+        "company": "Swile",
+        "url": "https://www.arbeitnow.fr/jobs/companies/swile/senior-site-reliability-engineer-sre-paris-france-242619",
+        "loc": "Paris, France",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-23 21:00"
+        "timestamp": "2026-12-24 04:41"
     },
     {
         "title": "Senior Manager Data & AI - People domaine",
@@ -45,7 +57,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-23 21:00"
+        "timestamp": "2026-12-24 04:41"
     },
     {
         "title": "Data Scientist - Internship - Downstream Forecast (f/m/d)",
@@ -57,7 +69,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 99,
-        "timestamp": "2026-12-23 21:00"
+        "timestamp": "2026-12-24 04:41"
     },
     {
         "title": "Data Scientist - Internship - Downstream Forecast (f/m/d)",
@@ -69,7 +81,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 99,
-        "timestamp": "2026-12-23 21:00"
+        "timestamp": "2026-12-24 04:41"
     },
     {
         "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
@@ -81,7 +93,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-23 21:00"
+        "timestamp": "2026-12-24 04:41"
     },
     {
         "title": "Senior Anwendungsentwickler / BizDevOps Engineer (m/w/d) (Ref.Nr.: 48671)",
@@ -93,7 +105,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-23 21:00"
+        "timestamp": "2026-12-24 04:41"
     },
     {
         "title": "(Senior) DevOps Engineer",
@@ -105,7 +117,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-23 21:00"
+        "timestamp": "2026-12-24 04:41"
     },
     {
         "title": "Data Engineer \u2013 Azure Databricks / Data Lakehouse",
@@ -117,19 +129,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 73,
-        "timestamp": "2026-12-23 21:00"
-    },
-    {
-        "title": "Senior .NET Software Engineer (AWS)",
-        "company": "PROSTAFF Schweiz GmbH",
-        "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-net-software-engineer-aws-bern-291503",
-        "loc": "Bern",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 58,
-        "timestamp": "2026-12-23 21:00"
+        "timestamp": "2026-12-24 04:41"
     },
     {
         "title": "Data Analyst",
@@ -141,6 +141,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-23 21:00"
+        "timestamp": "2026-12-24 04:41"
     }
 ]
