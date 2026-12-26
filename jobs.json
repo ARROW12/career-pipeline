@@ -1,75 +1,99 @@
 [
     {
-        "title": "AI Solution Architect (m/w/d)",
-        "company": "virtual7 GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-68916",
-        "loc": "Homeoffice",
+        "title": "Sr. Forward Deployed Engineer - FDE (Fullstack)",
+        "company": "databricks",
+        "url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-forward-deployed-engineer-fde-fullstack-munich-459985",
+        "loc": "Munich",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-26 04:21"
+        "tejas_score": 68,
+        "timestamp": "2026-12-26 14:38"
     },
     {
-        "title": "Sr Data Platform Engineer",
-        "company": "dataiku",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
-        "loc": "Remote",
+        "title": "Solutions Architect \u2013 Public Sector",
+        "company": "databricks",
+        "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-public-sector-munich-397521",
+        "loc": "Munich",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-26 04:21"
+        "tejas_score": 60,
+        "timestamp": "2026-12-26 14:38"
     },
     {
-        "title": "Senior DevOps Engineer",
-        "company": "nearform",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/nearform/senior-devops-engineer-430011",
-        "loc": "Remote",
+        "title": "Senior Python Backend Engineer (m/f/x)",
+        "company": "Makersite GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
+        "loc": "Remote job",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-26 04:21"
+        "tejas_score": 50,
+        "timestamp": "2026-12-26 14:38"
     },
     {
-        "title": "Senior Software Engineer (Data Platform, C++)",
-        "company": "Nebius",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-engineer-data-platform-c-london-314824",
+        "title": "Senior Solutions Consultant \u2013 Databricks (m/f/d)",
+        "company": "Ultratendency",
+        "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-solutions-consultant-databricks-magdeburg-saxony-anhalt-313944",
+        "loc": "Magdeburg, Saxony-Anhalt",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 100,
+        "timestamp": "2026-12-26 14:38"
+    },
+    {
+        "title": "Resident Solutions Architect \u2013 Databricks (m/f/d)",
+        "company": "Ultratendency",
+        "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/resident-solutions-architect-databricks-magdeburg-saxony-anhalt-491591",
+        "loc": "Magdeburg, Saxony-Anhalt",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 100,
+        "timestamp": "2026-12-26 14:38"
+    },
+    {
+        "title": "Senior Full-Stack Software Engineer, (Forward Deployed), GPS",
+        "company": "scaleai",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/scaleai/senior-full-stack-software-engineer-forward-deployed-gps-london-358371",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 54,
-        "timestamp": "2026-12-26 04:21"
+        "tejas_score": 53,
+        "timestamp": "2026-12-26 14:38"
     },
     {
-        "title": "Senior Data Scientist",
-        "company": "capco",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-scientist-425566",
-        "loc": "Remote",
+        "title": "Senior/Staff Data Scientist - Measurement, Experimentation & Causal Inference",
+        "company": "sonyinteractiveentertainmentglobal",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/senior-staff-data-scientist-measurement-experimentation-causal-inference-london-334373",
+        "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 54,
-        "timestamp": "2026-12-26 04:21"
+        "tejas_score": 61,
+        "timestamp": "2026-12-26 14:38"
     },
     {
-        "title": "Senior Data Engineer - AWS",
-        "company": "capco",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-engineer-aws-436404",
-        "loc": "Remote",
+        "title": "Data Scientist - Measurement, Experimentation & Causal Inference",
+        "company": "sonyinteractiveentertainmentglobal",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/data-scientist-measurement-experimentation-causal-inference-london-29055",
+        "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 73,
-        "timestamp": "2026-12-26 04:21"
+        "tejas_score": 61,
+        "timestamp": "2026-12-26 14:38"
     },
     {
         "title": "Sr Data Platform Engineer",
@@ -81,7 +105,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-26 04:21"
+        "timestamp": "2026-12-26 14:38"
     },
     {
         "title": "Experienced Data Engineer",
@@ -93,19 +117,19 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-26 04:21"
+        "timestamp": "2026-12-26 14:38"
     },
     {
-        "title": "Senior full stack engineer",
-        "company": "Nabla",
-        "url": "https://www.arbeitnow.fr/jobs/companies/nabla/senior-full-stack-engineer-paris-387739",
-        "loc": "Paris office",
+        "title": "Sr. Specialist Solutions Architect",
+        "company": "databricks",
+        "url": "https://www.arbeitnow.ch/jobs/companies/databricks/sr-specialist-solutions-architect-zurich-55456",
+        "loc": "Z\u00fcrich",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-26 04:21"
+        "tejas_score": 98,
+        "timestamp": "2026-12-26 14:38"
     },
     {
         "title": "Senior AI/ML Engineer",
@@ -117,31 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-26 04:21"
-    },
-    {
-        "title": "Software Engineer E-Commerce (m/w)",
-        "company": "Quantum Digital AG",
-        "url": "https://www.arbeitnow.ch/jobs/companies/quantum-digital-ag/software-engineer-e-commerce-m-w-dietlikon-456349",
-        "loc": "Dietlikon",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-26 04:21"
-    },
-    {
-        "title": "Senior AI Architect",
-        "company": "Artefactlinkedin",
-        "url": "https://www.arbeitnow.ch/jobs/companies/artefactlinkedin/senior-ai-architect-lausanne-vaud-zurich-243231",
-        "loc": "Lausanne, Vaud; Z\u00fcrich",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 60,
-        "timestamp": "2026-12-26 04:21"
+        "timestamp": "2026-12-26 14:38"
     },
     {
         "title": "Interim - Azure Data Platform Engineer",
@@ -153,7 +153,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 69,
-        "timestamp": "2026-12-26 04:21"
+        "timestamp": "2026-12-26 14:38"
     },
     {
         "title": "Data Analist E-commerce",
@@ -165,7 +165,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-26 04:21"
+        "timestamp": "2026-12-26 14:38"
     },
     {
         "title": "Junior Data Analyst",
@@ -177,30 +177,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-26 04:21"
-    },
-    {
-        "title": "Medior AI Engineer",
-        "company": "adesso Netherlands",
-        "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/medior-ai-engineer-utrecht-267516",
-        "loc": "Utrecht, Utrecht, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-26 04:21"
-    },
-    {
-        "title": "Senior AI Engineer",
-        "company": "adesso Netherlands",
-        "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/senior-ai-engineer-utrecht-313300",
-        "loc": "Utrecht, Utrecht, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-26 04:21"
+        "timestamp": "2026-12-26 14:38"
     }
 ]
