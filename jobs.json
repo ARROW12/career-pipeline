@@ -1,5 +1,29 @@
 [
     {
+        "title": "(Senior) Full Stack Engineer (m/f/d) Python",
+        "company": "Yoummday",
+        "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-full-stack-engineer-python-munich-27971",
+        "loc": "Munich",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 50,
+        "timestamp": "2026-12-29 19:42"
+    },
+    {
+        "title": "Founding Senior Software Engineer (Germany)",
+        "company": "Clipbook",
+        "url": "https://www.arbeitnow.com/jobs/companies/clipbook/founding-senior-software-engineer-germany-berlin-349580",
+        "loc": "Germany",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-29 19:42"
+    },
+    {
         "title": "Solution Architect & Tech Lead (w/m/d) \u2013 3D-SaaS und AWS",
         "company": "HydroMapper GmbH",
         "url": "https://www.arbeitnow.com/jobs/companies/hydromapper-gmbh/solution-architect-tech-lead-3d-saas-und-aws-hamburg-142080",
@@ -9,7 +33,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 51,
-        "timestamp": "2026-12-29 11:57"
+        "timestamp": "2026-12-29 19:42"
     },
     {
         "title": "Senior Data Engineer - Data Platform & Analytics (m/f/x) - Based in Germany",
@@ -21,79 +45,55 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-29 11:57"
+        "timestamp": "2026-12-29 19:42"
     },
     {
-        "title": "Manager of Data Science & Analytics, Money Movement and Revenue Streams",
-        "company": "Vinteden",
-        "url": "https://www.arbeitnow.com/jobs/companies/vinteden/manager-of-data-science-analytics-money-movement-and-revenue-streams-berlin-203150",
-        "loc": "Berlin",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-29 11:57"
-    },
-    {
-        "title": "Software Engineer, Backend (BI Platform)",
-        "company": "Deliveroo",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-backend-bi-platform-london-261745",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-29 11:57"
-    },
-    {
-        "title": "Analytics Engineer",
-        "company": "Taptapsend",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/taptapsend/analytics-engineer-london-161912",
+        "title": "Product Engineer",
+        "company": "Navys",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/navys/product-engineer-london-39628",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-29 11:57"
+        "timestamp": "2026-12-29 19:42"
     },
     {
-        "title": "Founding Engineer",
-        "company": "True Talent Solutions Partners",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-london-160822",
+        "title": "AI Engineer",
+        "company": "Navys",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/navys/ai-engineer-london-348768",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 60,
-        "timestamp": "2026-12-29 11:57"
+        "tejas_score": 45,
+        "timestamp": "2026-12-29 19:42"
     },
     {
-        "title": "Software engineer, generative AI (UK)",
-        "company": "Writer",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/writer/software-engineer-generative-ai-uk-london-365687",
-        "loc": "London, UK",
+        "title": "Founding Senior Software Engineer (Netherlands)",
+        "company": "Clipbook",
+        "url": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-netherlands-amsterdam-312741",
+        "loc": "Netherlands",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-29 11:57"
+        "tejas_score": 61,
+        "timestamp": "2026-12-29 19:42"
     },
     {
-        "title": "Staff Software Engineer",
-        "company": "Malt",
-        "url": "https://www.arbeitnow.fr/jobs/companies/malt/staff-software-engineer-paris-58295",
-        "loc": "Paris",
+        "title": "Founding Senior Software Engineer (Europe \u2013 Remote)",
+        "company": "Clipbook",
+        "url": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-europe-remote-amsterdam-424237",
+        "loc": "Europe",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-29 11:57"
+        "tejas_score": 61,
+        "timestamp": "2026-12-29 19:42"
     },
     {
         "title": "Data Scientist",
@@ -105,7 +105,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-29 11:57"
+        "timestamp": "2026-12-29 19:42"
     },
     {
         "title": "Lead Data Scientist, Vinted Go Carrier Technology",
@@ -117,7 +117,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-29 11:57"
+        "timestamp": "2026-12-29 19:42"
     },
     {
         "title": "Forward Deployed Engineer | Finance",
@@ -129,7 +129,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-29 11:57"
+        "timestamp": "2026-12-29 19:42"
     },
     {
         "title": "Forward Deployed Engineer | Retail & E-commerce",
@@ -141,7 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-29 11:57"
+        "timestamp": "2026-12-29 19:42"
     },
     {
         "title": "Forward Deployed Engineer | Utilities",
@@ -153,6 +153,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-29 11:57"
+        "timestamp": "2026-12-29 19:42"
     }
 ]
