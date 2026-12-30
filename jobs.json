@@ -1,5 +1,17 @@
 [
     {
+        "title": "AI Solution Architect (m/w/d)",
+        "company": "virtual7 GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-283613",
+        "loc": "Homeoffice",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-30 11:30"
+    },
+    {
         "title": "Data Platform & BI Lead (f/m/d)",
         "company": "isaraerospace",
         "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-platform-bi-lead-parsdorf-bavaria-489896",
@@ -9,79 +21,55 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-30 01:08"
+        "timestamp": "2026-12-30 11:30"
     },
     {
-        "title": "Data Platform Engineer (Mid-Level)",
-        "company": "sumup",
-        "url": "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-329247",
-        "loc": "Berlin",
+        "title": "Senior Application Security Engineer",
+        "company": "Globalizationpartners",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/globalizationpartners/senior-application-security-engineer-131466",
+        "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 76,
-        "timestamp": "2026-12-30 01:08"
+        "tejas_score": 46,
+        "timestamp": "2026-12-30 11:30"
     },
     {
-        "title": "(Senior) Full Stack Engineer (m/f/d) Python",
-        "company": "Yoummday",
-        "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-full-stack-engineer-python-munich-27971",
-        "loc": "Munich",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 50,
-        "timestamp": "2026-12-30 01:08"
-    },
-    {
-        "title": "Founding Senior Software Engineer (Germany)",
-        "company": "Clipbook",
-        "url": "https://www.arbeitnow.com/jobs/companies/clipbook/founding-senior-software-engineer-germany-berlin-349580",
-        "loc": "Germany",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-30 01:08"
-    },
-    {
-        "title": "Database SysOps Engineer",
-        "company": "Hargreaves Lansdown",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/database-sysops-engineer-bristol-163743",
-        "loc": "Bristol",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-30 01:08"
-    },
-    {
-        "title": "Product Engineer",
-        "company": "Navys",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/navys/product-engineer-london-39628",
+        "title": "Data Engineering Lead / Manager",
+        "company": "Manygroup",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-64003",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-30 01:08"
+        "tejas_score": 68,
+        "timestamp": "2026-12-30 11:30"
     },
     {
-        "title": "AI Engineer",
-        "company": "Navys",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/navys/ai-engineer-london-348768",
-        "loc": "London",
+        "title": "Senior Consultant (Data Engineer)",
+        "company": "Coeo",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/coeo/senior-consultant-data-engineer-reading-195946",
+        "loc": "Reading",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-30 01:08"
+        "tejas_score": 77,
+        "timestamp": "2026-12-30 11:30"
+    },
+    {
+        "title": "Data Engineer (F/H/NB)",
+        "company": "SFEIR",
+        "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/data-engineer-b-bordeaux-239157",
+        "loc": "Bordeaux",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 83,
+        "timestamp": "2026-12-30 11:30"
     },
     {
         "title": "Werkstudent Pricing & Data Analytics",
@@ -93,7 +81,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-30 01:08"
+        "timestamp": "2026-12-30 11:30"
     },
     {
         "title": "Founding Senior Software Engineer (Netherlands)",
@@ -105,7 +93,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-30 01:08"
+        "timestamp": "2026-12-30 11:30"
     },
     {
         "title": "Founding Senior Software Engineer (Europe \u2013 Remote)",
@@ -117,7 +105,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-30 01:08"
+        "timestamp": "2026-12-30 11:30"
     },
     {
         "title": "Data Scientist",
@@ -129,18 +117,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-30 01:08"
-    },
-    {
-        "title": "Lead Data Scientist, Vinted Go Carrier Technology",
-        "company": "Vinteden",
-        "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/lead-data-scientist-vinted-go-carrier-technology-amsterdam-251582",
-        "loc": "Amsterdam",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-30 01:08"
+        "timestamp": "2026-12-30 11:30"
     }
 ]
