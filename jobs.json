@@ -1,5 +1,41 @@
 [
     {
+        "title": "Founding Software Engineer -Data Science and Agentic Workflows",
+        "company": "Z3 Industries GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-software-engineer-data-science-and-agentic-workflows-stuttgart-400153",
+        "loc": "Stuttgart",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-30 18:58"
+    },
+    {
+        "title": "Senior Python Backend Engineer (m/f/x)",
+        "company": "Makersite GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242",
+        "loc": "Remote job",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 50,
+        "timestamp": "2026-12-30 18:58"
+    },
+    {
+        "title": "Forward Deployed AI Engineer (m/w/d)",
+        "company": "ANGEHEUERT GmbH Personalberatung",
+        "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
+        "loc": "Berlin",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-30 18:58"
+    },
+    {
         "title": "AI Solution Architect (m/w/d)",
         "company": "virtual7 GmbH",
         "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-283613",
@@ -9,55 +45,31 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-30 11:30"
+        "timestamp": "2026-12-30 18:58"
     },
     {
-        "title": "Data Platform & BI Lead (f/m/d)",
-        "company": "isaraerospace",
-        "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-platform-bi-lead-parsdorf-bavaria-489896",
-        "loc": "Parsdorf, Bavaria",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-30 11:30"
-    },
-    {
-        "title": "Senior Application Security Engineer",
-        "company": "Globalizationpartners",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/globalizationpartners/senior-application-security-engineer-131466",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-30 11:30"
-    },
-    {
-        "title": "Data Engineering Lead / Manager",
-        "company": "Manygroup",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-64003",
+        "title": "Product Engineer",
+        "company": "Stratos",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/product-engineer-london-156697",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 68,
-        "timestamp": "2026-12-30 11:30"
+        "tejas_score": 54,
+        "timestamp": "2026-12-30 18:58"
     },
     {
-        "title": "Senior Consultant (Data Engineer)",
-        "company": "Coeo",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/coeo/senior-consultant-data-engineer-reading-195946",
-        "loc": "Reading",
+        "title": "Forward Deployed Engineer",
+        "company": "Stratos",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/forward-deployed-engineer-london-228830",
+        "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 77,
-        "timestamp": "2026-12-30 11:30"
+        "tejas_score": 84,
+        "timestamp": "2026-12-30 18:58"
     },
     {
         "title": "Data Engineer (F/H/NB)",
@@ -69,7 +81,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 83,
-        "timestamp": "2026-12-30 11:30"
+        "timestamp": "2026-12-30 18:58"
     },
     {
         "title": "Werkstudent Pricing & Data Analytics",
@@ -81,42 +93,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-30 11:30"
-    },
-    {
-        "title": "Founding Senior Software Engineer (Netherlands)",
-        "company": "Clipbook",
-        "url": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-netherlands-amsterdam-312741",
-        "loc": "Netherlands",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-30 11:30"
-    },
-    {
-        "title": "Founding Senior Software Engineer (Europe \u2013 Remote)",
-        "company": "Clipbook",
-        "url": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-europe-remote-amsterdam-424237",
-        "loc": "Europe",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-30 11:30"
-    },
-    {
-        "title": "Data Scientist",
-        "company": "BridgeFund",
-        "url": "https://www.arbeitnow.nl/jobs/companies/bridgefund/data-scientist-amsterdam-106451",
-        "loc": "Amsterdam, Noord-Holland, Nederland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-30 11:30"
+        "timestamp": "2026-12-30 18:58"
     }
 ]
