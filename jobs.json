@@ -1,5 +1,41 @@
 [
     {
+        "title": "Senior Engineering Manager",
+        "company": "Vestiairecollective",
+        "url": "https://www.arbeitnow.com/jobs/companies/vestiairecollective/senior-engineering-manager-berlin-473777",
+        "loc": "Berlin",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
+        "title": "Cloud AI & Data Engineer \u2013 Databricks m/w/d - remote - deutschlandweit",
+        "company": "Jobgether",
+        "url": "https://www.arbeitnow.com/jobs/companies/jobgether/cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833",
+        "loc": "Germany",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 100,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
+        "title": "Forward Deployed AI Engineer (m/w/d)",
+        "company": "ANGEHEUERT GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044",
+        "loc": "Homeoffice",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
         "title": "Senior Data Scientist (m/w/d)",
         "company": "Machine Learning Reply",
         "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/senior-data-scientist-munich-177671",
@@ -9,7 +45,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 76,
-        "timestamp": "2026-12-31 00:50"
+        "timestamp": "2026-12-31 11:52"
     },
     {
         "title": "Senior Security Engineer - Detection & Response (m/f/x)",
@@ -21,7 +57,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-31 00:50"
+        "timestamp": "2026-12-31 11:52"
     },
     {
         "title": "Founding Software Engineer -Data Science and Agentic Workflows",
@@ -33,138 +69,198 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-31 00:50"
+        "timestamp": "2026-12-31 11:52"
     },
     {
-        "title": "Senior Python Backend Engineer (m/f/x)",
-        "company": "Makersite GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242",
-        "loc": "Remote job",
+        "title": "DevEx Engineering Manager",
+        "company": "prolific",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-devex-engineering-manager-406714",
+        "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 50,
-        "timestamp": "2026-12-31 00:50"
+        "tejas_score": 53,
+        "timestamp": "2026-12-31 11:52"
     },
     {
-        "title": "Forward Deployed AI Engineer (m/w/d)",
-        "company": "ANGEHEUERT GmbH Personalberatung",
-        "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
-        "loc": "Berlin",
+        "title": "Senior Azure Data Engineer (Databricks)",
+        "company": "capco",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-221478",
+        "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2026-12-31 00:50"
+        "tejas_score": 96,
+        "timestamp": "2026-12-31 11:52"
     },
     {
-        "title": "AI Solution Architect (m/w/d)",
-        "company": "virtual7 GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-283613",
-        "loc": "Homeoffice",
+        "title": "Senior Azure Data Engineer (Databricks)",
+        "company": "capco",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-44784",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 96,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
+        "title": "Director of Marketing Analytics, Tagging & Attribution",
+        "company": "Emburse",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/emburse/director-of-marketing-analytics-tagging-attribution-london-242042",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
+        "title": "Software/Data Engineer",
+        "company": "Prima",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/software-data-engineer-london-161138",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 84,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
+        "title": "Senior Machine Learning Engineer",
+        "company": "Prima",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/senior-machine-learning-engineer-london-118028",
+        "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-31 00:50"
+        "timestamp": "2026-12-31 11:52"
     },
     {
-        "title": "Data Engineering Lead / Manager",
-        "company": "ManyPets",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/manypets/data-engineering-lead-manager-london-303117",
+        "title": "Machine Learning Engineer",
+        "company": "Prima",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/machine-learning-engineer-london-105737",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 61,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
+        "title": "Data Software Engineer",
+        "company": "Prima",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/data-software-engineer-london-427280",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 76,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
+        "title": "Data Engineer",
+        "company": "Prima",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/data-engineer-london-419468",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 84,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
+        "title": "Software Engineer, Backend (BI Platform)",
+        "company": "Deliveroo ",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-backend-bi-platform-london-138054",
         "loc": "London, England, United Kingdom",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2026-12-31 00:50"
+        "timestamp": "2026-12-31 11:52"
     },
     {
-        "title": "Senior Fullstack Data Analyst (Growth Intelligence)",
-        "company": "Pleo",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/pleo/senior-fullstack-data-analyst-growth-intelligence-united-kingdom-64307",
-        "loc": "United Kingdom",
+        "title": "Customer Success Architect, EPM - Paris",
+        "company": "Pigment",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pigment/customer-success-architect-epm-paris-371734",
+        "loc": "Paris",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-31 00:50"
+        "timestamp": "2026-12-31 11:52"
     },
     {
-        "title": "Dev Ops Engineer",
-        "company": "Smarkets",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/smarkets/dev-ops-engineer-london-84894",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-31 00:50"
-    },
-    {
-        "title": "Data Engineer",
-        "company": "Smarkets",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/smarkets/data-engineer-london-493854",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-31 00:50"
-    },
-    {
-        "title": "Data Engineer (F/H/NB)",
-        "company": "SFEIR",
-        "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/data-engineer-b-bordeaux-239157",
+        "title": "Senior Data Platform Engineer (CDI)",
+        "company": "mirakllabs",
+        "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-data-platform-engineer-cdi-bordeaux-87498",
         "loc": "Bordeaux",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 83,
-        "timestamp": "2026-12-31 00:50"
+        "tejas_score": 68,
+        "timestamp": "2026-12-31 11:52"
     },
     {
-        "title": "Analytics Engineer \u2013 Revenue & Fabric (d/f/m)",
-        "company": "Cyclomedia Technology",
-        "url": "https://www.arbeitnow.nl/jobs/companies/cyclomedia-technology/analytics-engineer-revenue-fabric-zaltbommel-407361",
-        "loc": "Zaltbommel, Gelderland, Netherlands",
+        "title": "Senior Data Platform Engineer (CDI)",
+        "company": "mirakllabs",
+        "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-data-platform-engineer-cdi-paris-403105",
+        "loc": "Paris",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 54,
-        "timestamp": "2026-12-31 00:50"
+        "tejas_score": 68,
+        "timestamp": "2026-12-31 11:52"
     },
     {
-        "title": "Staff Software Engineer, Infrastructure",
-        "company": "Stream",
-        "url": "https://www.arbeitnow.nl/jobs/companies/stream/staff-software-engineer-infrastructure-amsterdam-172123",
-        "loc": "Amsterdam office",
+        "title": "Data Platform Engineer (CDI)",
+        "company": "mirakllabs",
+        "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-cdi-bordeaux-452686",
+        "loc": "Bordeaux",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 76,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
+        "title": "Data Platform Engineer",
+        "company": "mirakllabs",
+        "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-paris-289436",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 76,
+        "timestamp": "2026-12-31 11:52"
+    },
+    {
+        "title": "Staff Backend Engineer",
+        "company": "Manychat",
+        "url": "https://www.arbeitnow.nl/jobs/companies/manychat/staff-backend-engineer-amsterdam-netherlands-240202",
+        "loc": "Amsterdam, Netherlands",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-31 00:50"
-    },
-    {
-        "title": "Senior Product Engineer - Booking Management",
-        "company": "Wetravel",
-        "url": "https://www.arbeitnow.nl/jobs/companies/wetravel/senior-product-engineer-booking-management-amsterdam-383151",
-        "loc": "Amsterdam",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-31 00:50"
+        "timestamp": "2026-12-31 11:52"
     }
 ]
