@@ -1,5 +1,29 @@
 [
     {
+        "title": "Senior Data Scientist (m/w/d)",
+        "company": "Machine Learning Reply",
+        "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/senior-data-scientist-munich-177671",
+        "loc": "Munich, Bayern, Germany",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 76,
+        "timestamp": "2026-12-31 00:50"
+    },
+    {
+        "title": "Senior Security Engineer - Detection & Response (m/f/x)",
+        "company": "FINN",
+        "url": "https://www.arbeitnow.com/jobs/companies/finn/senior-security-engineer-detection-response-europe-330601",
+        "loc": "Europe",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-31 00:50"
+    },
+    {
         "title": "Founding Software Engineer -Data Science and Agentic Workflows",
         "company": "Z3 Industries GmbH",
         "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-software-engineer-data-science-and-agentic-workflows-stuttgart-400153",
@@ -9,7 +33,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-30 18:58"
+        "timestamp": "2026-12-31 00:50"
     },
     {
         "title": "Senior Python Backend Engineer (m/f/x)",
@@ -21,7 +45,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 50,
-        "timestamp": "2026-12-30 18:58"
+        "timestamp": "2026-12-31 00:50"
     },
     {
         "title": "Forward Deployed AI Engineer (m/w/d)",
@@ -33,7 +57,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-30 18:58"
+        "timestamp": "2026-12-31 00:50"
     },
     {
         "title": "AI Solution Architect (m/w/d)",
@@ -45,31 +69,55 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-30 18:58"
+        "timestamp": "2026-12-31 00:50"
     },
     {
-        "title": "Product Engineer",
-        "company": "Stratos",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/product-engineer-london-156697",
+        "title": "Data Engineering Lead / Manager",
+        "company": "ManyPets",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/manypets/data-engineering-lead-manager-london-303117",
+        "loc": "London, England, United Kingdom",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 68,
+        "timestamp": "2026-12-31 00:50"
+    },
+    {
+        "title": "Senior Fullstack Data Analyst (Growth Intelligence)",
+        "company": "Pleo",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/pleo/senior-fullstack-data-analyst-growth-intelligence-united-kingdom-64307",
+        "loc": "United Kingdom",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2026-12-31 00:50"
+    },
+    {
+        "title": "Dev Ops Engineer",
+        "company": "Smarkets",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/smarkets/dev-ops-engineer-london-84894",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 54,
-        "timestamp": "2026-12-30 18:58"
+        "tejas_score": 53,
+        "timestamp": "2026-12-31 00:50"
     },
     {
-        "title": "Forward Deployed Engineer",
-        "company": "Stratos",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/forward-deployed-engineer-london-228830",
+        "title": "Data Engineer",
+        "company": "Smarkets",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/smarkets/data-engineer-london-493854",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 84,
-        "timestamp": "2026-12-30 18:58"
+        "tejas_score": 61,
+        "timestamp": "2026-12-31 00:50"
     },
     {
         "title": "Data Engineer (F/H/NB)",
@@ -81,18 +129,42 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 83,
-        "timestamp": "2026-12-30 18:58"
+        "timestamp": "2026-12-31 00:50"
     },
     {
-        "title": "Werkstudent Pricing & Data Analytics",
-        "company": "Athora Netherlands",
-        "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/werkstudent-pricing-data-analytics-amsterdam-481598",
-        "loc": "Amsterdam, Noord-Holland, Nederland",
+        "title": "Analytics Engineer \u2013 Revenue & Fabric (d/f/m)",
+        "company": "Cyclomedia Technology",
+        "url": "https://www.arbeitnow.nl/jobs/companies/cyclomedia-technology/analytics-engineer-revenue-fabric-zaltbommel-407361",
+        "loc": "Zaltbommel, Gelderland, Netherlands",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2026-12-30 18:58"
+        "tejas_score": 54,
+        "timestamp": "2026-12-31 00:50"
+    },
+    {
+        "title": "Staff Software Engineer, Infrastructure",
+        "company": "Stream",
+        "url": "https://www.arbeitnow.nl/jobs/companies/stream/staff-software-engineer-infrastructure-amsterdam-172123",
+        "loc": "Amsterdam office",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-31 00:50"
+    },
+    {
+        "title": "Senior Product Engineer - Booking Management",
+        "company": "Wetravel",
+        "url": "https://www.arbeitnow.nl/jobs/companies/wetravel/senior-product-engineer-booking-management-amsterdam-383151",
+        "loc": "Amsterdam",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2026-12-31 00:50"
     }
 ]
