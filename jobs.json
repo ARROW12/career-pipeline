@@ -1,87 +1,207 @@
 [
     {
-        "title": "Software Engineer (f/m/d)",
-        "company": "Manex AI GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/manex-ai-gmbh/software-engineer-munich-301659",
-        "loc": "Munich",
+        "title": "TRACKING & ANALYTICS ENGINEER (m/w/d)",
+        "company": "Rausgegangen GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/tracking-analytics-engineer-koln-278441",
+        "loc": "K\u00f6ln",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 61,
-        "timestamp": "2026-12-31 19:26"
+        "tejas_score": 53,
+        "timestamp": "2027-01-01 01:08"
     },
     {
-        "title": "Senior Engineering Manager",
-        "company": "Vestiairecollective",
-        "url": "https://www.arbeitnow.com/jobs/companies/vestiairecollective/senior-engineering-manager-berlin-473777",
+        "title": "Senior ML Engineer (f/m/x) - Computer Vision and Vision-Language Models for Earth Observation",
+        "company": "LiveEO GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-ml-engineer-computer-vision-and-vision-language-models-for-earth-observation-liveeo-gmbh-berlin-office-hybrid-59236",
+        "loc": "LiveEO GmbH Berlin Office (Hybrid)",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2027-01-01 01:08"
+    },
+    {
+        "title": "Senior Geospatial Data Engineer - Government Solutions (f/m/x)",
+        "company": "LiveEO GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
+        "loc": "LiveEO GmbH Berlin Office (Hybrid)",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2027-01-01 01:08"
+    },
+    {
+        "title": "Senior Full Stack Engineer with German (f/m/x) - Government Solutions",
+        "company": "LiveEO GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-full-stack-engineer-with-german-government-solutions-liveeo-gmbh-berlin-office-hybrid-284821",
+        "loc": "LiveEO GmbH Berlin Office (Hybrid)",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2027-01-01 01:08"
+    },
+    {
+        "title": "Engineering Manager for Government Solutions (f/m/x)",
+        "company": "LiveEO GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/engineering-manager-for-government-solutions-liveeo-gmbh-berlin-office-hybrid-112303",
+        "loc": "LiveEO GmbH Berlin Office (Hybrid)",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2027-01-01 01:08"
+    },
+    {
+        "title": "Senior Software Engineer, Privacy",
+        "company": "mozilla",
+        "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-software-engineer-privacy-386548",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2027-01-01 01:08"
+    },
+    {
+        "title": "Staff Site Reliability Engineer (x/f/m)",
+        "company": "Doctolib",
+        "url": "https://www.arbeitnow.com/jobs/companies/doctolib/staff-site-reliability-engineer-berlin-404083",
         "loc": "Berlin",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2026-12-31 19:26"
+        "timestamp": "2027-01-01 01:08"
     },
     {
-        "title": "Cloud AI & Data Engineer \u2013 Databricks m/w/d - remote - deutschlandweit",
-        "company": "Jobgether",
-        "url": "https://www.arbeitnow.com/jobs/companies/jobgether/cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833",
-        "loc": "Germany",
+        "title": "Senior Site Reliability Engineer (x/f/m)",
+        "company": "Doctolib",
+        "url": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-site-reliability-engineer-berlin-353492",
+        "loc": "Berlin",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 100,
-        "timestamp": "2026-12-31 19:26"
+        "tejas_score": 46,
+        "timestamp": "2027-01-01 01:08"
     },
     {
-        "title": "Operations Data Analyst",
-        "company": "Zable",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/zable/operations-data-analyst-london-316761",
+        "title": "Principal Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
+        "company": "Doctolib",
+        "url": "https://www.arbeitnow.com/jobs/companies/doctolib/principal-machine-learning-engineer-applied-ai-llms-berlin-254638",
+        "loc": "Berlin",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 50,
+        "timestamp": "2027-01-01 01:08"
+    },
+    {
+        "title": "Data Engineer",
+        "company": "Spectrum Life",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/spectrum-life/remote-data-engineer-115536",
+        "loc": "Remote - UK",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 84,
+        "timestamp": "2027-01-01 01:08"
+    },
+    {
+        "title": "Forward Deployed AI Engineer",
+        "company": "dept",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/dept/forward-deployed-ai-engineer-london-16107",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2026-12-31 19:26"
+        "timestamp": "2027-01-01 01:08"
     },
     {
-        "title": "DevEx Engineering Manager",
-        "company": "prolific",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-devex-engineering-manager-406714",
+        "title": "Senior Software Engineer, Privacy",
+        "company": "mozilla",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/senior-software-engineer-privacy-38639",
         "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-31 19:26"
+        "tejas_score": 45,
+        "timestamp": "2027-01-01 01:08"
     },
     {
-        "title": "Senior Azure Data Engineer (Databricks)",
-        "company": "capco",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-221478",
+        "title": "Staff Analytics - Data Analytics Solutions",
+        "company": "Decathlontechnology",
+        "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/staff-analytics-data-analytics-solutions-paris-paris-villeneuve-dascq-nord-446255",
+        "loc": "Paris, Paris; Villeneuve-d'Ascq, Nord",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 100,
+        "timestamp": "2027-01-01 01:08"
+    },
+    {
+        "title": "Senior Software Engineer, Privacy",
+        "company": "mozilla",
+        "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/senior-software-engineer-privacy-262058",
         "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 96,
-        "timestamp": "2026-12-31 19:26"
+        "tejas_score": 45,
+        "timestamp": "2027-01-01 01:08"
     },
     {
-        "title": "Senior Azure Data Engineer (Databricks)",
-        "company": "capco",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-44784",
-        "loc": "Remote",
+        "title": "Senior Agents Platform Engineer (x/f/m)",
+        "company": "Doctolib",
+        "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-agents-platform-engineer-levallois-perret-295335",
+        "loc": "Paris",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 96,
-        "timestamp": "2026-12-31 19:26"
+        "tejas_score": 61,
+        "timestamp": "2027-01-01 01:08"
+    },
+    {
+        "title": "Senior IA Inference Engineer (x/f/m)",
+        "company": "Doctolib",
+        "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-ia-inference-engineer-levallois-perret-384250",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 46,
+        "timestamp": "2027-01-01 01:08"
+    },
+    {
+        "title": "Senior Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
+        "company": "Doctolib",
+        "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-machine-learning-engineer-applied-ai-llms-levallois-perret-133050",
+        "loc": "Paris",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 50,
+        "timestamp": "2027-01-01 01:08"
     },
     {
         "title": "Senior Forward-Deployed Engineer - EMEA (France)",
@@ -93,19 +213,19 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2026-12-31 19:26"
+        "timestamp": "2027-01-01 01:08"
     },
     {
-        "title": "Customer Success Architect, EPM - Paris",
-        "company": "Pigment",
-        "url": "https://www.arbeitnow.fr/jobs/companies/pigment/customer-success-architect-epm-paris-371734",
-        "loc": "Paris",
+        "title": "Senior Software Engineer, Privacy",
+        "company": "mozilla",
+        "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/senior-software-engineer-privacy-265840",
+        "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2026-12-31 19:26"
+        "timestamp": "2027-01-01 01:08"
     },
     {
         "title": "Python Software Engineer - Product team",
@@ -117,18 +237,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 50,
-        "timestamp": "2026-12-31 19:26"
-    },
-    {
-        "title": "Staff Backend Engineer",
-        "company": "Manychat",
-        "url": "https://www.arbeitnow.nl/jobs/companies/manychat/staff-backend-engineer-amsterdam-netherlands-240202",
-        "loc": "Amsterdam, Netherlands",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2026-12-31 19:26"
+        "timestamp": "2027-01-01 01:08"
     }
 ]
