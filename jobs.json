@@ -1,5 +1,29 @@
 [
     {
+        "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
+        "loc": "Karlsruhe, Baden-W\u00fcrttemberg, Deutschland",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 45,
+        "timestamp": "2027-01-01 12:05"
+    },
+    {
+        "title": "Data Analytics Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+        "loc": "Homeoffice",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 69,
+        "timestamp": "2027-01-01 12:05"
+    },
+    {
         "title": "TRACKING & ANALYTICS ENGINEER (m/w/d)",
         "company": "Rausgegangen GmbH",
         "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/tracking-analytics-engineer-koln-278441",
@@ -9,7 +33,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Senior ML Engineer (f/m/x) - Computer Vision and Vision-Language Models for Earth Observation",
@@ -21,7 +45,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Senior Geospatial Data Engineer - Government Solutions (f/m/x)",
@@ -33,7 +57,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Senior Full Stack Engineer with German (f/m/x) - Government Solutions",
@@ -45,7 +69,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Engineering Manager for Government Solutions (f/m/x)",
@@ -57,91 +81,19 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
-        "title": "Senior Software Engineer, Privacy",
-        "company": "mozilla",
-        "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-software-engineer-privacy-386548",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2027-01-01 01:08"
-    },
-    {
-        "title": "Staff Site Reliability Engineer (x/f/m)",
-        "company": "Doctolib",
-        "url": "https://www.arbeitnow.com/jobs/companies/doctolib/staff-site-reliability-engineer-berlin-404083",
-        "loc": "Berlin",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2027-01-01 01:08"
-    },
-    {
-        "title": "Senior Site Reliability Engineer (x/f/m)",
-        "company": "Doctolib",
-        "url": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-site-reliability-engineer-berlin-353492",
-        "loc": "Berlin",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2027-01-01 01:08"
-    },
-    {
-        "title": "Principal Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
-        "company": "Doctolib",
-        "url": "https://www.arbeitnow.com/jobs/companies/doctolib/principal-machine-learning-engineer-applied-ai-llms-berlin-254638",
-        "loc": "Berlin",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 50,
-        "timestamp": "2027-01-01 01:08"
-    },
-    {
-        "title": "Data Engineer",
-        "company": "Spectrum Life",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/spectrum-life/remote-data-engineer-115536",
-        "loc": "Remote - UK",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 84,
-        "timestamp": "2027-01-01 01:08"
-    },
-    {
-        "title": "Forward Deployed AI Engineer",
-        "company": "dept",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/dept/forward-deployed-ai-engineer-london-16107",
+        "title": "Data Engineer III - FMX",
+        "company": "Fanaticsfbg",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/data-engineer-iii-fmx-london-46445",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 53,
-        "timestamp": "2027-01-01 01:08"
-    },
-    {
-        "title": "Senior Software Engineer, Privacy",
-        "company": "mozilla",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/senior-software-engineer-privacy-38639",
-        "loc": "Remote",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Staff Analytics - Data Analytics Solutions",
@@ -153,7 +105,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 100,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Senior Software Engineer, Privacy",
@@ -165,7 +117,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Senior Agents Platform Engineer (x/f/m)",
@@ -177,7 +129,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Senior IA Inference Engineer (x/f/m)",
@@ -189,7 +141,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Senior Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
@@ -201,7 +153,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 50,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Senior Forward-Deployed Engineer - EMEA (France)",
@@ -213,7 +165,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Senior Software Engineer, Privacy",
@@ -225,7 +177,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     },
     {
         "title": "Python Software Engineer - Product team",
@@ -237,6 +189,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 50,
-        "timestamp": "2027-01-01 01:08"
+        "timestamp": "2027-01-01 12:05"
     }
 ]
