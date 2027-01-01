@@ -1,99 +1,15 @@
 [
     {
-        "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
-        "loc": "Karlsruhe, Baden-W\u00fcrttemberg, Deutschland",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2027-01-01 12:05"
-    },
-    {
-        "title": "Data Analytics Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
-        "loc": "Homeoffice",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 69,
-        "timestamp": "2027-01-01 12:05"
-    },
-    {
-        "title": "TRACKING & ANALYTICS ENGINEER (m/w/d)",
-        "company": "Rausgegangen GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/tracking-analytics-engineer-koln-278441",
-        "loc": "K\u00f6ln",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2027-01-01 12:05"
-    },
-    {
-        "title": "Senior ML Engineer (f/m/x) - Computer Vision and Vision-Language Models for Earth Observation",
-        "company": "LiveEO GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-ml-engineer-computer-vision-and-vision-language-models-for-earth-observation-liveeo-gmbh-berlin-office-hybrid-59236",
-        "loc": "LiveEO GmbH Berlin Office (Hybrid)",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2027-01-01 12:05"
-    },
-    {
-        "title": "Senior Geospatial Data Engineer - Government Solutions (f/m/x)",
-        "company": "LiveEO GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
-        "loc": "LiveEO GmbH Berlin Office (Hybrid)",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2027-01-01 12:05"
-    },
-    {
-        "title": "Senior Full Stack Engineer with German (f/m/x) - Government Solutions",
-        "company": "LiveEO GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-full-stack-engineer-with-german-government-solutions-liveeo-gmbh-berlin-office-hybrid-284821",
-        "loc": "LiveEO GmbH Berlin Office (Hybrid)",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2027-01-01 12:05"
-    },
-    {
-        "title": "Engineering Manager for Government Solutions (f/m/x)",
-        "company": "LiveEO GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/engineering-manager-for-government-solutions-liveeo-gmbh-berlin-office-hybrid-112303",
-        "loc": "LiveEO GmbH Berlin Office (Hybrid)",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2027-01-01 12:05"
-    },
-    {
-        "title": "Data Engineer III - FMX",
-        "company": "Fanaticsfbg",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/data-engineer-iii-fmx-london-46445",
+        "title": "Senior Forward Deployed Engineer",
+        "company": "Stratos",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/senior-forward-deployed-engineer-london-367187",
         "loc": "London",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2027-01-01 12:05"
+        "tejas_score": 46,
+        "timestamp": "2027-01-01 21:55"
     },
     {
         "title": "Staff Analytics - Data Analytics Solutions",
@@ -105,7 +21,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 100,
-        "timestamp": "2027-01-01 12:05"
+        "timestamp": "2027-01-01 21:55"
     },
     {
         "title": "Senior Software Engineer, Privacy",
@@ -117,7 +33,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2027-01-01 12:05"
+        "timestamp": "2027-01-01 21:55"
     },
     {
         "title": "Senior Agents Platform Engineer (x/f/m)",
@@ -129,7 +45,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2027-01-01 12:05"
+        "timestamp": "2027-01-01 21:55"
     },
     {
         "title": "Senior IA Inference Engineer (x/f/m)",
@@ -141,7 +57,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 46,
-        "timestamp": "2027-01-01 12:05"
+        "timestamp": "2027-01-01 21:55"
     },
     {
         "title": "Senior Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
@@ -153,7 +69,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 50,
-        "timestamp": "2027-01-01 12:05"
+        "timestamp": "2027-01-01 21:55"
     },
     {
         "title": "Senior Forward-Deployed Engineer - EMEA (France)",
@@ -165,7 +81,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 61,
-        "timestamp": "2027-01-01 12:05"
+        "timestamp": "2027-01-01 21:55"
     },
     {
         "title": "Senior Software Engineer, Privacy",
@@ -177,7 +93,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2027-01-01 12:05"
+        "timestamp": "2027-01-01 21:55"
     },
     {
         "title": "Python Software Engineer - Product team",
@@ -189,6 +105,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 50,
-        "timestamp": "2027-01-01 12:05"
+        "timestamp": "2027-01-01 21:55"
     }
 ]
