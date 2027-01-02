@@ -1,63 +1,63 @@
 [
     {
-        "title": "Data Platform Engineer",
-        "company": "Fanduel",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055",
-        "loc": "Edinburgh",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 53,
-        "timestamp": "2027-01-02 04:39"
-    },
-    {
-        "title": "Senior Forward Deployed Engineer",
-        "company": "Stratos",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/senior-forward-deployed-engineer-london-367187",
-        "loc": "London",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 46,
-        "timestamp": "2027-01-02 04:39"
-    },
-    {
-        "title": "Data Scientist H/F - Paris",
-        "company": "AVISIA",
-        "url": "https://www.arbeitnow.fr/jobs/companies/avisia/data-scientist-h-f-paris-378765",
-        "loc": "Paris, \u00cele-de-France, France",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2027-01-02 04:39"
-    },
-    {
-        "title": "Staff Analytics - Data Analytics Solutions",
-        "company": "Decathlontechnology",
-        "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/staff-analytics-data-analytics-solutions-paris-paris-villeneuve-dascq-nord-446255",
-        "loc": "Paris, Paris; Villeneuve-d'Ascq, Nord",
-        "desc": "Relevant opportunity.",
-        "source": "Aggregator",
-        "employment_type": "Full-Time",
-        "workplace_type": "Remote",
-        "tejas_score": 100,
-        "timestamp": "2027-01-02 04:39"
-    },
-    {
-        "title": "Senior Software Engineer, Privacy",
-        "company": "mozilla",
-        "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/senior-software-engineer-privacy-262058",
+        "title": "Senior Sales Engineer, Enterprise",
+        "company": "Fivetran",
+        "url": "https://www.arbeitnow.com/jobs/companies/fivetran/remote-senior-sales-engineer-enterprise-289438",
         "loc": "Remote",
         "desc": "Relevant opportunity.",
         "source": "Aggregator",
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
-        "tejas_score": 45,
-        "timestamp": "2027-01-02 04:39"
+        "tejas_score": 75,
+        "timestamp": "2027-01-02 15:00"
+    },
+    {
+        "title": "Senior Backend Engineer - Search Features & APIs (SABR)",
+        "company": "Constructor",
+        "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-backend-engineer-search-features-apis-sabr-munich-70359",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2027-01-02 15:00"
+    },
+    {
+        "title": "Working Student - Data Science (f/m/d)",
+        "company": "adjoe",
+        "url": "https://www.arbeitnow.com/jobs/companies/adjoe/working-student-data-science-hamburg-267897",
+        "loc": "Hamburg",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 69,
+        "timestamp": "2027-01-02 15:00"
+    },
+    {
+        "title": "Threat Research Engineer, Security Factory: Threat Research",
+        "company": "gitlab",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-threat-research-engineer-security-factory-threat-research-480662",
+        "loc": "Remote",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2027-01-02 15:00"
+    },
+    {
+        "title": "Senior Applied Value Engineer - AI Process Optimisation & Pre-Sales",
+        "company": "celonis",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/celonis/senior-applied-value-engineer-ai-process-optimisation-pre-sales-london-139962",
+        "loc": "London",
+        "desc": "Relevant opportunity.",
+        "source": "Aggregator",
+        "employment_type": "Full-Time",
+        "workplace_type": "Remote",
+        "tejas_score": 53,
+        "timestamp": "2027-01-02 15:00"
     },
     {
         "title": "Staff Data Scientist, Trust & Safety",
@@ -69,7 +69,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 68,
-        "timestamp": "2027-01-02 04:39"
+        "timestamp": "2027-01-02 15:00"
     },
     {
         "title": "Senior Software Engineer, Privacy",
@@ -81,7 +81,7 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 45,
-        "timestamp": "2027-01-02 04:39"
+        "timestamp": "2027-01-02 15:00"
     },
     {
         "title": "Python Software Engineer - Product team",
@@ -93,6 +93,6 @@
         "employment_type": "Full-Time",
         "workplace_type": "Remote",
         "tejas_score": 50,
-        "timestamp": "2027-01-02 04:39"
+        "timestamp": "2027-01-02 15:00"
     }
 ]
